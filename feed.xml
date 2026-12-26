@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>叶卢庆 · 文章</title>
+<link>https://yelq.github.io/</link>
+<description>Math 3.0 中文译本译者。在这里记录数学笔记、翻译札记与一些零散的想法。</description>
+<language>zh-cn</language>
+<atom:link href="https://yelq.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>
