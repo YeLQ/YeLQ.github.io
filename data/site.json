@@ -1,8 +1,9 @@
 {
   "name": "叶卢庆",
+  "title": "叶卢庆个人主页",
   "latin": "YeLQ",
-  "tagline": "数学 · 翻译 · 随笔",
-  "bio": "Math 3.0 中文译本译者。在这里记录数学笔记、翻译札记与一些零散的想法。",
+  "tagline": "",
+  "bio": "Math 3.0 中文译本译者。这里收录我的文章、微博与项目。",
   "github": "https://github.com/YeLQ",
   "email": ""
 }

@@ -195,7 +195,7 @@ main { flex: 1 0 auto; }
 /* ---------- Hero (home) ---------- */
 .hero {
     position: relative;
-    padding: clamp(64px, 11vw, 116px) 0 36px;
+    padding: clamp(52px, 8vw, 88px) 0 32px;
     background:
         radial-gradient(720px 360px at 88% 0%, rgba(20, 94, 87, .085), transparent 68%),
         radial-gradient(520px 300px at 8% 18%, rgba(180, 83, 42, .05), transparent 70%);
@@ -218,12 +218,12 @@ main { flex: 1 0 auto; }
     opacity: .7;
 }
 .hero-name {
-    margin: 0 0 20px;
+    margin: 0 0 18px;
     font-family: var(--font-serif);
     font-weight: 800;
-    font-size: clamp(44px, 7vw, 72px);
-    line-height: 1.16;
-    letter-spacing: .03em;
+    font-size: clamp(30px, 4.2vw, 40px);
+    line-height: 1.28;
+    letter-spacing: .04em;
     color: var(--ink);
 }
 .hero-bio {
