@@ -332,6 +332,87 @@ main { flex: 1 0 auto; }
     padding: 30px 0 24px;
 }
 
+/* ---------- Site search (articles / microblogs / questions) ---------- */
+.page-search {
+    margin-top: 18px;
+    max-width: 540px;
+}
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 1px 2px rgba(28, 26, 23, .03);
+    transition: border-color .16s ease, box-shadow .16s ease;
+}
+.search-box:focus-within {
+    border-color: rgba(20, 94, 87, .55);
+    box-shadow: 0 0 0 3px rgba(20, 94, 87, .10);
+}
+.search-icon {
+    position: absolute;
+    left: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    color: var(--faint);
+    pointer-events: none;
+}
+.search-icon svg { width: 16px; height: 16px; }
+.search-input {
+    width: 100%;
+    margin: 0;
+    padding: 10px 40px 10px 38px;
+    border: 0;
+    outline: none;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.4;
+    -webkit-appearance: none;
+    appearance: none;
+}
+.search-input::placeholder { color: var(--faint); }
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
+.search-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--paper-2);
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color .15s ease, color .15s ease;
+}
+.search-clear[hidden] { display: none; }
+.search-clear:hover { background: #ebe6db; color: var(--ink); }
+.search-status {
+    min-height: 17px;
+    margin-top: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: .01em;
+    color: var(--faint);
+}
+.is-search-hidden { display: none !important; }
+.search-empty { margin-top: 10px; }
+
 /* ---------- Article list ---------- */
 .article-list { display: flex; flex-direction: column; }
 .article-row {
@@ -1505,14 +1586,34 @@ main { flex: 1 0 auto; }
 .qtag-panel-head h2 { margin: 0; font-family: var(--font-serif); font-size: 17px; font-weight: 700; letter-spacing: .03em; color: var(--ink); }
 .qtag-panel-head span { font-size: 12px; color: var(--faint); }
 .qtag-tree, .qtag-children { list-style: none; margin: 0; padding: 0; }
-.qtag-children { margin-top: 2px; margin-left: 12px; padding-left: 14px; border-left: 1px dashed var(--line); }
+.qtag-children[hidden] { display: none; }
+.qtag-children { margin-top: 2px; margin-left: 10px; padding-left: 14px; border-left: 1px dashed var(--line); }
 .qtag-node { margin: 1px 0; }
+.qtag-row { display: flex; align-items: center; gap: 2px; }
+.qtag-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--faint);
+    cursor: pointer;
+    transition: background-color .15s ease, color .15s ease;
+}
+.qtag-toggle:hover { background: var(--accent-soft); color: var(--accent-strong); }
+.qtag-toggle svg { width: 10px; height: 10px; transition: transform .18s ease; }
+.qtag-toggle[aria-expanded="true"] svg { transform: rotate(90deg); }
+.qtag-toggle-spacer { width: 20px; height: 20px; flex-shrink: 0; display: inline-block; }
 .qtag-link {
     display: inline-flex;
     align-items: center;
     gap: 7px;
     padding: 4px 9px;
-    margin-left: -9px;
     border-radius: 7px;
     font-size: 13.5px;
     line-height: 1.6;
@@ -2104,6 +2205,7 @@ main { flex: 1 0 auto; }
     .site-nav .nav-ext span.nav-ext-label { display: none; }
     .hero { padding-top: 44px; }
     .hero-bio { font-size: 18px; }
+    .page-search { margin-top: 14px; }
     .about-intro { font-size: 17px; line-height: 1.9; }
     .about-card { padding: 18px 18px 16px; }
     .cv-item { grid-template-columns: 92px minmax(0, 1fr); gap: 10px; }

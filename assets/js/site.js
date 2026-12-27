@@ -241,6 +241,34 @@
         });
     }
 
+    // ---------- 题目集锦标签树：默认折叠，点击箭头逐级展开 ----------
+    function initTagTree() {
+        document.querySelectorAll('.qtag-toggle').forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                var row = btn.closest('.qtag-row');
+                var li = row ? row.parentElement : btn.parentElement;
+                var children = null;
+                if (li) {
+                    for (var i = 0; i < li.children.length; i++) {
+                        if (li.children[i].classList && li.children[i].classList.contains('qtag-children')) {
+                            children = li.children[i];
+                            break;
+                        }
+                    }
+                }
+                if (!children) return;
+                var expanded = btn.getAttribute('aria-expanded') === 'true';
+                children.hidden = expanded;
+                btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+                var label = expanded ? '展开子标签' : '收起子标签';
+                btn.setAttribute('title', label);
+                btn.setAttribute('aria-label', label);
+            });
+        });
+    }
+
     // ---------- 页脚年份 ----------
     function initYear() {
         document.querySelectorAll('[data-current-year]').forEach(function (el) {
@@ -253,6 +281,7 @@
         initLightbox();
         initMicroblogs();
         initArticlePage();
+        initTagTree();
         initYear();
     }
 
