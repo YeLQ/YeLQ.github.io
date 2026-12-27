@@ -307,9 +307,26 @@ const KATEX_OPTIONS = {
         });
     }
 
+    // 过长的行间公式自动缩小字号以适配卡片宽度（最多缩到 0.72em），仍超出则横向滚动
+    function fitDisplayMath(container) {
+        if (!container) return;
+        container.querySelectorAll('.katex-display').forEach(function (el) {
+            el.style.removeProperty('font-size');
+            var guard = 0;
+            while (el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && guard < 8) {
+                guard++;
+                var cur = parseFloat(el.style.fontSize) || 1;
+                var next = Math.max(0.72, cur * (el.clientWidth / el.scrollWidth) * 0.985);
+                if (next >= cur - 0.01) break;
+                el.style.fontSize = next.toFixed(2) + 'em';
+            }
+        });
+    }
+
     function afterRender(container) {
         normalizeImageSizes(container);
         try { renderMathInElement(container, KATEX_OPTIONS); } catch (e) { /* ignore */ }
+        fitDisplayMath(container);
         if (typeof enhanceCodeBlocks === 'function') enhanceCodeBlocks(container);
         if (typeof resolveCrossArticleRefs === 'function') resolveCrossArticleRefs(container);
         decorateLinks(container);
@@ -430,6 +447,14 @@ const KATEX_OPTIONS = {
             renderSolution(sols[idx] || {}, box);
         });
         bindCopyButtons();
+        // 解答默认折叠：展开后重新适配一次行间公式宽度
+        document.querySelectorAll('details.q-solution').forEach(function (d) {
+            d.addEventListener('toggle', function () {
+                if (!d.open) return;
+                var body = d.querySelector('.q-solution-body');
+                if (body) fitDisplayMath(body);
+            });
+        });
     }
 
     if (document.readyState === 'loading') {
