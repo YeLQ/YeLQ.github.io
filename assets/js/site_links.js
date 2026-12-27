@@ -51,8 +51,25 @@
                 return '<span class="site-internal-ref" title="知识库内部链接：微博 #' + escapeHtml(mid) + '（未发布到主页）">' + escapeHtml(disp) + '</span>';
             }
 
-            // 其余知识库内部协议：题目 q: / 收藏 fav: / AI 聊天 c: / 书籍批注 ba: / 书籍页码 b: / 评注 comment:
-            if (/^\/?(q:\d+|fav:\d+|c:\d+|ba:\d+|b:\d+:\d+|comment:\d+)/.test(norm)) {
+            // 题目 q:<id>（可带 /analysis/<seq> 解法子链）或 /q/<id>、/questions/<id>/
+            var qMatch = norm.match(/^\/?q:(\d+)(?:\/(?:analysis\/)?(\d+))?/)
+                || norm.match(/^\/?q\/(\d+)(?:\/(?:analysis\/)?(\d+))?/)
+                || norm.match(/^\/?questions\/(\d+)\/?(?:#solution-(\d+))?/);
+            if (qMatch) {
+                var qid = qMatch[1];
+                var qseq = qMatch[2] || '';
+                var qEntry = idx.questions && idx.questions[qid];
+                if (qEntry) {
+                    var qUrl = (typeof qEntry === 'string') ? qEntry : (qEntry.url || ('/questions/' + qid + '/'));
+                    var qTitle = (typeof qEntry === 'string') ? ('题目 #' + qid) : (qEntry.title || ('题目 #' + qid));
+                    var qHref = qUrl + (qseq ? ('#solution-' + qseq) : '');
+                    return '<a href="' + escapeHtml(qHref) + '" class="site-cross-link" title="' + escapeHtml(qTitle) + '">' + escapeHtml(disp) + '</a>';
+                }
+                return '<span class="site-internal-ref" title="知识库内部链接：题目 #' + escapeHtml(qid) + '（尚未上传到题目集锦）">' + escapeHtml(disp) + '</span>';
+            }
+
+            // 其余知识库内部协议：收藏 fav: / AI 聊天 c: / 书籍批注 ba: / 书籍页码 b: / 评注 comment:
+            if (/^\/?(fav:\d+|c:\d+|ba:\d+|b:\d+:\d+|comment:\d+)/.test(norm)) {
                 return '<span class="site-internal-ref" title="知识库内部链接：' + escapeHtml(tgt) + '">' + escapeHtml(disp) + '</span>';
             }
 

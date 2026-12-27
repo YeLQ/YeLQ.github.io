@@ -51,14 +51,16 @@
             } else {
                 el.classList.remove('article-link-pending');
                 el.classList.add('article-ref-broken');
-                el.title = '该文章尚未在个人主页发布';
+                el.title = '该文章或题目尚未在个人主页发布';
             }
         });
     };
 
     function findArticleByTitle(title) {
         var titles = INDEX.articleTitles || {};
-        return titles[title] || null;
+        if (titles[title]) return titles[title];
+        var qtitles = INDEX.questionTitles || {};
+        return qtitles[title] || null;
     }
 
     // ---------- 外部链接在新标签页打开 ----------

@@ -1241,6 +1241,19 @@ main { flex: 1 0 auto; }
     border-bottom: 1px dashed rgba(47, 93, 138, .35);
     cursor: help;
 }
+.prose-question a.site-cross-link,
+.article-preview a.site-cross-link {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(20, 94, 87, .45);
+    transition: background-color .15s ease, border-color .15s ease;
+}
+.prose-question a.site-cross-link:hover,
+.article-preview a.site-cross-link:hover {
+    background: rgba(20, 94, 87, .07);
+    border-bottom-style: solid;
+    border-bottom-color: var(--accent);
+}
 
 /* Footnote references */
 .article-preview sup.article-footnote-ref { line-height: 0; font-size: .78em; }
@@ -1910,6 +1923,7 @@ main { flex: 1 0 auto; }
     border-radius: 14px;
     background: #fff;
     overflow: hidden;
+    scroll-margin-top: 84px;
     transition: border-color .18s ease, box-shadow .18s ease;
 }
 .q-solution[open] {

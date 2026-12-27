@@ -466,6 +466,20 @@ const KATEX_OPTIONS = {
                 if (body) fitDisplayMath(body);
             });
         });
+        openSolutionFromHash();
+        window.addEventListener('hashchange', openSolutionFromHash);
+    }
+
+    // 从题目内链 q:<id>/analysis/<seq> 跳转过来时，展开并定位到对应解答
+    function openSolutionFromHash() {
+        var m = String(window.location.hash || '').match(/^#solution-(\d+)$/);
+        if (!m) return;
+        var det = document.querySelector('details.q-solution[data-seq="' + (parseInt(m[1], 10) - 1) + '"]');
+        if (!det) return;
+        det.open = true;
+        var body = det.querySelector('.q-solution-body');
+        if (body) fitDisplayMath(body);
+        setTimeout(function () { det.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 60);
     }
 
     if (document.readyState === 'loading') {
