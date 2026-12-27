@@ -5,5 +5,40 @@
   "tagline": "",
   "bio": "数学学习者。这里收录我的文章、微博与项目。",
   "github": "https://github.com/YeLQ",
-  "email": ""
+  "email": "",
+  "about": {
+    "birth_year": 1992,
+    "intro": "叶卢庆，1992 年生，现为浙江省永嘉中学高中数学教师。工作之余，我一直在自学数学，对数学、数学教育、物理都有一定的兴趣。",
+    "education": {
+      "school": "杭州师范大学",
+      "major": "数学与应用数学（师范）专业",
+      "degree": "本科"
+    },
+    "experience": [
+      {
+        "period": "2020 — 至今",
+        "org": "浙江省永嘉中学",
+        "role": "高中数学教师"
+      },
+      {
+        "period": "2015 — 2020",
+        "org": "永嘉县永临中学",
+        "role": "高中数学教师"
+      }
+    ],
+    "interests": [
+      "数学",
+      "数学教育",
+      "物理"
+    ],
+    "wechat": "mryeluqing",
+    "zhihu": "https://www.zhihu.com/people/yeluqing",
+    "translation": {
+      "title": "微积分溯源——伟大思想的历程",
+      "authors": "陈见柯、林开亮、叶卢庆 译",
+      "publisher": "人民邮电出版社",
+      "year": "2023"
+    },
+    "statement": "本站发布的文字，除非特殊说明，均为本人自己撰写，不是 AI 生成的；凡使用 AI 撰写或辅助生成的内容，都会明确注明。"
+  }
 }
