@@ -294,7 +294,21 @@ const KATEX_OPTIONS = {
         return out;
     }
 
+    // 把 {width=N%} 转为 --img-pct 自定义属性，交给 CSS 统一控制成图尺寸（避免图过大/过小）
+    function normalizeImageSizes(container) {
+        if (!container) return;
+        container.querySelectorAll('img.preview-img, .preview-figure').forEach(function (el) {
+            var w = el.style ? el.style.width : '';
+            if (w && /%\s*$/.test(w)) {
+                var pct = parseFloat(w);
+                if (!isNaN(pct)) el.style.setProperty('--img-pct', String(pct));
+            }
+            el.style.removeProperty('width');
+        });
+    }
+
     function afterRender(container) {
+        normalizeImageSizes(container);
         try { renderMathInElement(container, KATEX_OPTIONS); } catch (e) { /* ignore */ }
         if (typeof enhanceCodeBlocks === 'function') enhanceCodeBlocks(container);
         if (typeof resolveCrossArticleRefs === 'function') resolveCrossArticleRefs(container);
