@@ -6,16 +6,16 @@
       "url": "/articles/14/",
       "published_at": "2026-07-20",
       "published_iso": "2026-07-20T00:21:22+08:00",
-      "updated_at": "2026-12-26",
-      "updated_iso": "2026-12-26T23:24:08+08:00",
+      "updated_at": "2026-12-27",
+      "updated_iso": "2026-12-27T13:26:40+08:00",
       "tags": [
         "数学教育"
       ],
       "excerpt": "在中学数学的教学与测试中，数学语言的严谨性是培养学生逻辑思维的基石。量词（如全称量词 和存在量词 ）作为形式逻辑的核心符号，其使用必须严格遵循规范。然而，在日常的教辅资料甚至部分高水平中学的考试卷中，量词使用不规范，甚至…",
-      "content_hash": "fb136b04c901dd40e7898198543c5c0b2c6b143c1a22effe3f03d250705c629d",
-      "resynced": false,
-      "sync_count": 1,
-      "synced_at": "2026-12-26T23:24:08+08:00"
+      "content_hash": "f82c4bda299dd6aeea073fb194e50c5972191a7a28064fdb4fe281c781452970",
+      "synced_at": "2026-12-27T13:26:40+08:00",
+      "resynced": true,
+      "sync_count": 2
     }
   ]
 }
