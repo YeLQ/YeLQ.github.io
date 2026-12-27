@@ -1,6 +1,66 @@
 {
   "questions": [
     {
+      "id": 449,
+      "title": "题目 #449",
+      "question_type": "detailed_answer",
+      "question_type_label": "解答题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
+      "originality": "原创",
+      "source": "",
+      "content": "我国古代数学典籍《九章算术·商功》中记载了一种名为\"刍童\"的几何体(\"刍\"指草,\"童\"指堆,原指形似草料堆的台状体).在立体几何中,刍童是指上下两个底面均为矩形、两底面互相平行且对应边互相平行的六面体(四个侧面均为梯形).\n\n如图所示的刍童 $ABCD\\text{-}A_1B_1C_1D_1$ 中,上底面矩形 $A_1B_1C_1D_1$ 的边长 $A_1B_1 = a$,$B_1C_1 = b$(面积 $S_1 = ab$),下底面矩形 $ABCD$ 的边长 $AB = c$,$BC = d$(面积 $S_2 = cd$),其中 $0 < a < c$,$0 < b < d$;两底面之间的距离(高)为 $h$,且上、下底面中心的连线垂直于底面.\n\n\n![插图](/assets/uploads/5f14fcff34ac4fcca306b8709630b22b.png){width=50 align=center}\n\n\n\n(1)试通过适当的分割,用 $a, b, c, d, h$ 推导出该刍童的体积公式 $V$;\n\n(2)刍童并不一定是四棱台.请写出该刍童恰好为四棱台时 $a, b, c, d$ 应满足的数量关系,并验证此时(1)中所得公式与教材中的棱台体积公式 $V = \\dfrac{1}{3}(S_1 + S_2 + \\sqrt{S_1 S_2})h$ 一致.",
+      "lead_in": "",
+      "conclusion": "",
+      "options": [],
+      "option_layout": "single",
+      "image_paths": [
+        {
+          "path": "/assets/uploads/5f14fcff34ac4fcca306b8709630b22b.png",
+          "align": "center",
+          "width": 50
+        }
+      ],
+      "analyses": [
+        {
+          "title": "解法1",
+          "content": "(1) 如图所示,过顶点 $A_{1},B_{1},C_{1},D_{1}$ 依次作底面的垂足,分别记为 $E,F,G,H$.再过点 $E,F,G,H$ 分别作线段 $DA,AB,BC,CD$ 的垂线,得到垂足如图所示.则\n![图片解答](/assets/uploads/d86ecb4237b948dab8f51a247fb4a2f0.png){width=50}\n\n$$\n \\begin{align*}\nV_{ABCD-A_{1}B_{1}C_{1}D_{1}}&=2V_{MEA_{1}-NFB_{1}}+2V_{PFB_{1}-QGC_{1}}+ 4 V_{A_{1}-AMEK}+V_{EFGH-A_{1}B_{1}C_{1}D_{1}}\n\\\\&=2 \\frac{\\left( \\frac{d-b}{2} \\right) h}{2}a+2\\frac{\\left( \\frac{c-a}{2}\\right)h }{2}b+ 4 \\frac{\\left( \\frac{c-a}{2} \\right) \\left( \\frac{d-b}{2} \\right) h}{3}+abh\n\\\\&=\\frac{h}{6}\\left( 2(ab+cd)+(bc+da) \\right) \n\\end{align*} \n$$\n\n(2) 当且仅当 $\\frac{a}{c}=\\frac{b}{d}$ 时,刍童是个台体.此时,\n$$\n V_{ABCD-A_{1}B_{1}C_{1}D_{1}}=\\frac{1}{3}had+\\frac{1}{3}hab+\\frac{1}{3}hcd=\\frac{1}{3}h(ab+cd+ad) =\\frac{1}{3}h(S_{1}+S_{2}+\\sqrt{ S_{1}S_{2} }).\n$$",
+          "image_paths": [
+            {
+              "path": "/assets/uploads/d86ecb4237b948dab8f51a247fb4a2f0.png",
+              "align": "center",
+              "width": 100
+            }
+          ]
+        }
+      ],
+      "links": [],
+      "tag_chains": [
+        [
+          {
+            "id": 6,
+            "name": "立体几何",
+            "sort_order": 9
+          },
+          {
+            "id": 559,
+            "name": "表面积、体积与外接内切球",
+            "sort_order": 2
+          }
+        ]
+      ],
+      "url": "/questions/449/",
+      "shared_at": "2026-12-27",
+      "shared_iso": "2026-12-27T14:23:24+08:00",
+      "created_iso": "2026-12-15T11:21:17+08:00",
+      "updated_iso": "2026-12-19T09:53:53+08:00",
+      "excerpt": "我国古代数学典籍《九章算术·商功》中记载了一种名为\"刍童\"的几何体(\"刍\"指草,\"童\"指堆,原指形似草料堆的台状体).在立体几何中,刍童是指上下两个底面均为矩形、两底面互相平行且对应边互相平行的六面体(四个侧面均为梯形). 如图所示的刍童 中,上底面矩形 的边长 , (面积 ),…",
+      "content_hash": "a98f76335283ad77fef854b002b65c176c7698a9e8fe5dd5dbe108e5d40f067c",
+      "synced_at": "2026-12-27T14:23:24+08:00",
+      "resynced": false,
+      "sync_count": 1
+    },
+    {
       "id": 450,
       "title": "题目 #450",
       "question_type": "detailed_answer",
