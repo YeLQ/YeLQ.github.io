@@ -1,6 +1,59 @@
 {
   "questions": [
     {
+      "id": 355,
+      "title": "题目 #355",
+      "question_type": "detailed_answer",
+      "question_type_label": "解答题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
+      "originality": "原创",
+      "source": "代数导引(万哲先)",
+      "content": "设 $S=\\{a+b\\sqrt[3]{2}\\mid a,b\\in\\mathbf{Q}\\}$,其中加法与乘法均按实数运算.证明:$S$ 不是域.",
+      "lead_in": "",
+      "conclusion": "",
+      "options": [],
+      "option_layout": "single",
+      "image_paths": [],
+      "analyses": [
+        {
+          "title": "解法1",
+          "content": "这是因为 $S$ 关于实数乘法不封闭.举例如下:因为 $\\sqrt[3]{ 2 }\\in S$,如果 $S$ 是域,则 $\\sqrt[3]{ 2 }\\cdot \\sqrt[3]{ 2 }=\\sqrt[3]{ 4 }\\in S$,然而 假如存在有理数 $a,b$,使得\n$$\n \\sqrt[3]{ 4 } =a+b \\sqrt[3]{ 2 },\n$$\n上式是关于 $\\sqrt[3]{ 2 }$ 的一元二次方程,解得\n$$\n\\sqrt[3]{2}=\\frac{b\\pm \\sqrt{ b^2+4a }}{2},\n$$\n记 $\\frac{b}{2}=m$,$\\frac{b^2+4a}{4}=n$,其中 $m,n$ 为有理数,则\n$$\n \\sqrt[3]{2}=m\\pm \\sqrt{ n }, \\tag{1}\n$$\n上式两边同时立方,可得\n$$\n 2= m^3+3mn\\pm (n+3m^2) \\sqrt{ n }\n$$\n可得 $\\sqrt{ n }$ 为有理数,结合 (1) 式可得 $\\sqrt[3]{2}$ 为有理数.矛盾.因此假设错误,故不存在有理数 $a,b$,使得 $\\sqrt[3]{4}=a+b \\sqrt[3]{2}$.因此 $S$ 关于实数乘法不封闭,它不是域.",
+          "image_paths": []
+        }
+      ],
+      "links": [],
+      "tag_chains": [
+        [
+          {
+            "id": 158,
+            "name": "抽象代数：群、环、域",
+            "sort_order": 14
+          },
+          {
+            "id": 159,
+            "name": "域",
+            "sort_order": 4
+          },
+          {
+            "id": 772,
+            "name": "域的定义、公理验证与非域判别",
+            "sort_order": 1
+          }
+        ]
+      ],
+      "url": "/questions/355/",
+      "shared_at": "2026-12-27",
+      "shared_iso": "2026-12-27T22:16:07+08:00",
+      "created_iso": "2026-10-23T22:52:06+08:00",
+      "updated_iso": "2026-12-27T22:15:53+08:00",
+      "excerpt": "设 ,其中加法与乘法均按实数运算.证明: 不是域.",
+      "content_hash": "8dfb16dfd68fad70fe5a96481599cc80757c210bed94b50c38a11cd3958c41ca",
+      "synced_at": "2026-12-27T22:16:07+08:00",
+      "resynced": false,
+      "sync_count": 1
+    },
+    {
       "id": 449,
       "title": "题目 #449",
       "question_type": "detailed_answer",
