@@ -1631,6 +1631,40 @@ main { flex: 1 0 auto; }
 }
 .q-card-date { font-family: var(--font-mono); font-size: 11px; color: var(--faint); white-space: nowrap; }
 
+/* 题目集锦总页：编号索引 */
+.q-num-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+    gap: 10px;
+}
+.q-num-chip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 6px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-family: var(--font-mono);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    line-height: 1.2;
+    color: var(--ink-2);
+    transition: border-color .16s ease, color .16s ease, background-color .16s ease, transform .16s ease, box-shadow .16s ease;
+}
+.q-num-chip:hover {
+    border-color: rgba(20, 94, 87, .45);
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(28, 26, 23, .05);
+}
+.q-num-chip:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
 /* Question detail */
 .q-page {
     max-width: 840px;
@@ -2118,4 +2152,9 @@ main { flex: 1 0 auto; }
     .site-nav a.active::after { left: 5px; right: 5px; }
     .site-nav .nav-ext-label { display: none; }
     .site-nav .nav-ext svg { width: 14px; height: 14px; }
+}
+
+@media (max-width: 640px) {
+    .q-num-grid { grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: 8px; }
+    .q-num-chip { padding: 9px 4px; font-size: 12.5px; }
 }
