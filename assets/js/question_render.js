@@ -323,7 +323,18 @@ const KATEX_OPTIONS = {
         });
     }
 
+    // 清除 Markdown 多个空行产生的空白段落（<p>&nbsp;</p>），避免题干/解答出现大片空隙
+    function cleanupEmptyParagraphs(container) {
+        if (!container) return;
+        container.querySelectorAll('p').forEach(function (p) {
+            if (p.querySelector('img, video, svg, .katex, math')) return;
+            var txt = (p.textContent || '').replace(/\u00a0/g, '').trim();
+            if (!txt) p.remove();
+        });
+    }
+
     function afterRender(container) {
+        cleanupEmptyParagraphs(container);
         normalizeImageSizes(container);
         try { renderMathInElement(container, KATEX_OPTIONS); } catch (e) { /* ignore */ }
         fitDisplayMath(container);
