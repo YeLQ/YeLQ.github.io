@@ -1,6 +1,132 @@
 {
   "questions": [
     {
+      "id": 375,
+      "title": "题目 #375",
+      "question_type": "detailed_answer",
+      "question_type_label": "解答题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
+      "originality": "未标注",
+      "source": "",
+      "content": "若 $f\\left( x\\right)  = {x}^2 + {px} + q$ ,求证: $\\left| {f\\left( 1\\right) }\\right| ，\\left| {f\\left( 2\\right) }\\right| ，\\left| {f\\left( 3\\right) }\\right|$ 中至少有一个不小于 $\\frac{1}{2}$ .",
+      "lead_in": "",
+      "conclusion": "",
+      "options": [],
+      "option_layout": "single",
+      "image_paths": [],
+      "analyses": [
+        {
+          "title": "解法1",
+          "content": "假设结论不成立,即 $|f(1)| < \\frac{1}{2}$、$|f(2)| < \\frac{1}{2}$、$|f(3)| < \\frac{1}{2}$ 同时成立.\n\n由 $f(x) = x^2 + px + q$,代入得:\n$$\n\\begin{cases}\n|1 + p + q| < \\frac{1}{2} \\\\\n|4 + 2p + q| < \\frac{1}{2} \\\\\n|9 + 3p + q| < \\frac{1}{2}\n\\end{cases}\n$$\n\n展开上述绝对值不等式,得:\n$$\n\\begin{cases}\n-\\frac{3}{2} < p + q < -\\frac{1}{2} & \\quad \\text{①} \\\\\n-\\frac{9}{2} < 2p + q < -\\frac{7}{2} & \\quad \\text{②} \\\\\n-\\frac{19}{2} < 3p + q < -\\frac{17}{2} & \\quad \\text{③}\n\\end{cases}\n$$\n\n设:\n$$\n\\begin{cases}\np + q = x \\\\\n2p + q = y\n\\end{cases}\n\\iff\n\\begin{cases}\np = y - x \\\\\nq = 2x - y\n\\end{cases}\n$$\n\n则式 ③ 中的 $3p + q$ 可表示为:\n$$\n3p + q = 3(y - x) + (2x - y) = 2y - x\n$$\n\n由式 ①、② 可得 $x, y$ 的取值范围:\n$$\n-\\frac{3}{2} < x < -\\frac{1}{2} \\implies \\frac{1}{2} < -x < \\frac{3}{2}\n$$\n$$\n-\\frac{9}{2} < y < -\\frac{7}{2} \\implies -9 < 2y < -7\n$$\n\n将上述两式同向相加,得:\n$$\n-9 + \\frac{1}{2} < 2y - x < -7 + \\frac{3}{2}\n$$\n即:\n$$\n-\\frac{17}{2} < 2y - x < -\\frac{11}{2}\n$$\n\n然而,由式 ③ 直接可知:\n$$\n-\\frac{19}{2} < 2y - x < -\\frac{17}{2}\n$$\n\n因为开区间 $\\left( -\\frac{19}{2}, -\\frac{17}{2} \\right)$ 与 $\\left( -\\frac{17}{2}, -\\frac{11}{2} \\right)$ 的交集为空集,实数 $2y - x$ 不可能同时满足上述两个范围,**产生矛盾**.\n\n故假设不成立,原命题得证,即 $|f(1)|$、$|f(2)|$、$|f(3)|$ 中至少有一个不小于 $\\frac{1}{2}$.",
+          "image_paths": []
+        }
+      ],
+      "links": [],
+      "tag_chains": [
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 3505,
+            "name": "存在性命题的否定",
+            "sort_order": 62
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 147,
+            "name": "MSC 26 一元实函数",
+            "sort_order": 17
+          },
+          {
+            "id": 4527,
+            "name": "绝对值（概念）",
+            "sort_order": 539
+          }
+        ],
+        [
+          {
+            "id": 194,
+            "name": "推理与证明",
+            "sort_order": 194
+          },
+          {
+            "id": 951,
+            "name": "基本证明方法",
+            "sort_order": 3
+          },
+          {
+            "id": 1527,
+            "name": "证明方法",
+            "sort_order": 32
+          },
+          {
+            "id": 4784,
+            "name": "反证法",
+            "sort_order": 10
+          }
+        ],
+        [
+          {
+            "id": 194,
+            "name": "推理与证明",
+            "sort_order": 194
+          },
+          {
+            "id": 2594,
+            "name": "数学命题的语言",
+            "sort_order": 8
+          },
+          {
+            "id": 19929,
+            "name": "数学命题的否定",
+            "sort_order": 18
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 193,
+            "name": "MSC 未分类",
+            "sort_order": 63
+          },
+          {
+            "id": 24728,
+            "name": "二次函数",
+            "sort_order": 227
+          }
+        ]
+      ],
+      "url": "/questions/375/",
+      "shared_at": "2026-12-28",
+      "shared_iso": "2026-12-28T10:42:12+08:00",
+      "created_iso": "2026-10-31T12:58:23+08:00",
+      "updated_iso": "2026-10-31T13:50:49+08:00",
+      "excerpt": "若 ,求证: 中至少有一个不小于 .",
+      "content_hash": "2f927c56ec351ebbfa80fe37dc7708e984d09f36dbf4251ba09e3ae2ddb76d67",
+      "synced_at": "2026-12-28T10:42:12+08:00",
+      "resynced": false,
+      "sync_count": 1
+    },
+    {
       "id": 425,
       "title": "题目 #425",
       "question_type": "detailed_answer",
