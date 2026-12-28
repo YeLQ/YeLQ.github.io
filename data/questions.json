@@ -1,6 +1,150 @@
 {
   "questions": [
     {
+      "id": 425,
+      "title": "题目 #425",
+      "question_type": "detailed_answer",
+      "question_type_label": "解答题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
+      "originality": "原创",
+      "source": "",
+      "content": "17世纪,在微积分诞生之前,求一般曲线上某一点处的切线方程是数学界的核心难题之一.1637年,法国数学家笛卡儿在《几何学》中提出了一种纯代数方法——后世称为\"笛卡儿圆法\"(又称\"法线法\"),巧妙地将求切线的问题转化为求与曲线相切的圆的圆心问题.\n\n\n![插图](/assets/uploads/1cd28d0555f14867bd9409bd2d8c8853.png){width=60 align=center}\n\n\n其基本思想如下:设光滑曲线经过点 $C(x_0, y_0)$(其中 $y_0 \\neq 0$).在 $x$ 轴上取一点 $P(v, 0)$ 为圆心,以 $\\vert{}CP\\vert{}$ 为半径作圆.通常情况下,该圆与曲线除交于点 $C$ 外,在点 $C$ 附近还会交于另一点 $E$.沿 $x$ 轴移动圆心 $P$,当交点 $E$ 无限趋近并与点 $C$ 重合时,该圆便与曲线在点 $C$ 处相切.此时同时满足以下两个特征:\n\n(a). 几何特征:直线 $CP$ 垂直于曲线在点 $C$ 处的切线(称直线 $CP$ 为曲线在点 $C$ 处的法线).\n\n(b). 代数特征:联立圆的方程与曲线的方程,消去 $y$ 后得到的关于 $x$ 的多项式方程,在 $x = x_0$ 处有重根(即该多项式含有因式 $(x - x_0)^2$;特别地,若消元后得到关于 $x$ 的一元二次方程,则其两根均为 $x_0$).\n\n利用这一重根条件求出圆心横坐标 $v$ 后,法线 $CP$ 的方向即可确定,从而就能直接求得曲线在点 $C$ 处的切线方程.\n\n已知椭圆 $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1 \\ (a > b > 0)$,点 $C(x_0, y_0)$ 为椭圆上的任意一点.请结合上述材料,完成下列问题:\n\n1. 当 $y_0 \\neq 0$ 时,设以 $x$ 轴上的点 $P(v, 0)$ 为圆心且经过点 $C$ 的圆与椭圆在点 $C$ 处相切.利用\"笛卡儿圆法\",求圆心横坐标 $v$ 关于 $a, b, x_0$ 的表达式.\n\n2. 根据第(1)问的结果,求椭圆在点 $C(x_0, y_0)$($y_0 \\neq 0$)处的切线方程;并进一步讨论当 $y_0 = 0$ 时的情形,说明椭圆上任意一点 $C(x_0, y_0)$ 处的切线的统一方程.\n\n3. 记椭圆的左、右焦点分别为 $F_1, F_2$.当 $y_0 \\neq 0$ 时,利用第(1)问中求得的点 $P(v, 0)$,证明 $\\angle F_{1}CP=\\angle F_{2}CP$.",
+      "lead_in": "",
+      "conclusion": "",
+      "options": [],
+      "option_layout": "single",
+      "image_paths": [
+        {
+          "path": "/assets/uploads/1cd28d0555f14867bd9409bd2d8c8853.png",
+          "align": "center",
+          "width": 60
+        }
+      ],
+      "analyses": [
+        {
+          "title": "解法1",
+          "content": "(本题解答由 AI 生成)\n\n**参考答案**:\n(1)$v=\\dfrac{a^2-b^2}{a^2}x_0$.\n(2)当 $y_0\\neq 0$ 时,切线方程为 $\\dfrac{x_0x}{a^2}+\\dfrac{y_0y}{b^2}=1$;当 $y_0=0$ 时,切线为 $x=x_0$.椭圆上任意一点 $C(x_0,y_0)$ 处的切线统一方程为 $\\dfrac{x_0x}{a^2}+\\dfrac{y_0y}{b^2}=1$.\n(3)$\\angle F_1CP=\\angle F_2CP$,证明见详细解析.\n\n**详细解析**:\n\n(1)以 $P(v,0)$ 为圆心且过点 $C(x_0,y_0)$ 的圆方程为\n\n$$(x-v)^2+y^2=(x_0-v)^2+y_0^2.$$\n\n由椭圆方程得\n\n$$y^2=b^2\\left(1-\\frac{x^2}{a^2}\\right),\\qquad y_0^2=b^2\\left(1-\\frac{x_0^2}{a^2}\\right).$$\n\n代入圆方程并整理:\n\n$$(x-v)^2-(x_0-v)^2+\\frac{b^2}{a^2}(x_0^2-x^2)=0.$$\n\n展开得\n\n$$\\left(1-\\frac{b^2}{a^2}\\right)x^2-2vx+\\left[2vx_0-\\left(1-\\frac{b^2}{a^2}\\right)x_0^2\\right]=0.$$\n\n令 $A=1-\\dfrac{b^2}{a^2}>0$,则上式是关于 $x$ 的一元二次方程:\n\n$$Ax^2-2vx+\\left(2vx_0-Ax_0^2\\right)=0.$$\n\n由笛卡儿圆法的重根条件,该方程的两根均为 $x_0$.由韦达定理,\n\n$$2x_0=\\frac{2v}{A},$$\n\n所以\n\n$$v=Ax_0=\\left(1-\\frac{b^2}{a^2}\\right)x_0=\\frac{a^2-b^2}{a^2}x_0.$$\n\n(2)由(1)知法线 $CP$ 的方向向量可取\n\n$$\\overrightarrow{PC}=(x_0-v,y_0)=\\left(\\frac{b^2}{a^2}x_0,\\ y_0\\right).$$\n\n切线与法线垂直,故以 $\\overrightarrow{PC}$ 为法向量.于是切线方程为\n\n$$\\frac{b^2}{a^2}x_0(x-x_0)+y_0(y-y_0)=0.$$\n\n两边同乘 $a^2$,得\n\n$$b^2x_0x+a^2y_0y=b^2x_0^2+a^2y_0^2.$$\n\n因为 $C(x_0,y_0)$ 在椭圆上,所以\n\n$$\\frac{x_0^2}{a^2}+\\frac{y_0^2}{b^2}=1,$$\n\n即\n\n$$b^2x_0^2+a^2y_0^2=a^2b^2.$$\n\n因此切线方程为\n\n$$b^2x_0x+a^2y_0y=a^2b^2,$$\n\n即\n\n$$\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1.$$\n\n当 $y_0=0$ 时,$x_0=\\pm a$,椭圆在顶点处的切线为竖直直线 $x=x_0$.此时统一方程化为\n\n$$\\frac{x_0x}{a^2}=1,$$\n\n即\n\n$$x=\\frac{a^2}{x_0}=x_0.$$\n\n故椭圆上任意一点 $C(x_0,y_0)$ 处的切线统一方程为\n\n$$\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1.$$\n\n(3)设 $c=\\sqrt{a^2-b^2}$,则左、右焦点分别为\n\n$$F_1(-c,0),\\qquad F_2(c,0).$$\n\n由(1)得\n\n$$v=\\frac{a^2-b^2}{a^2}x_0=\\frac{c^2}{a^2}x_0.$$\n\n因此\n\n$$\\overrightarrow{CF_1}=(-c-x_0,-y_0),\\qquad \\overrightarrow{CF_2}=(c-x_0,-y_0),$$\n\n$$\\overrightarrow{CP}=(v-x_0,-y_0)=\\left(-\\frac{b^2}{a^2}x_0,\\ -y_0\\right).$$\n\n计算点积:\n\n$$\\overrightarrow{CF_1}\\cdot\\overrightarrow{CP}=(-c-x_0)(v-x_0)+y_0^2=\\frac{b^2}{a^2}(cx_0+x_0^2)+y_0^2.$$\n\n代入 $y_0^2=b^2\\left(1-\\dfrac{x_0^2}{a^2}\\right)$,得\n\n$$\\overrightarrow{CF_1}\\cdot\\overrightarrow{CP}=b^2+\\frac{b^2c}{a^2}x_0=b^2\\left(1+\\frac{cx_0}{a^2}\\right).$$\n\n同理,\n\n$$\\overrightarrow{CF_2}\\cdot\\overrightarrow{CP}=(c-x_0)(v-x_0)+y_0^2=\\frac{b^2}{a^2}(x_0^2-cx_0)+y_0^2=b^2\\left(1-\\frac{cx_0}{a^2}\\right).$$\n\n再计算模长:\n\n$$|\\overrightarrow{CF_1}|^2=(x_0+c)^2+y_0^2=\\left(a+\\frac{c}{a}x_0\\right)^2,$$\n\n$$|\\overrightarrow{CF_2}|^2=(x_0-c)^2+y_0^2=\\left(a-\\frac{c}{a}x_0\\right)^2.$$\n\n因为 $y_0\\neq 0$,所以 $|x_0|<a$,于是 $a\\pm\\dfrac{c}{a}x_0>0$.故\n\n$$|\\overrightarrow{CF_1}|=a+\\frac{c}{a}x_0,\\qquad |\\overrightarrow{CF_2}|=a-\\frac{c}{a}x_0.$$\n\n于是\n\n$$\\frac{\\overrightarrow{CF_1}\\cdot\\overrightarrow{CP}}{|\\overrightarrow{CF_1}|}\n=\\frac{b^2\\left(1+\\dfrac{cx_0}{a^2}\\right)}{a+\\dfrac{c}{a}x_0}\n=\\frac{b^2}{a},$$\n\n$$\\frac{\\overrightarrow{CF_2}\\cdot\\overrightarrow{CP}}{|\\overrightarrow{CF_2}|}\n=\\frac{b^2\\left(1-\\dfrac{cx_0}{a^2}\\right)}{a-\\dfrac{c}{a}x_0}\n=\\frac{b^2}{a}.$$\n\n所以\n\n$$\\frac{\\overrightarrow{CF_1}\\cdot\\overrightarrow{CP}}{|\\overrightarrow{CF_1}||\\overrightarrow{CP}|}\n=\n\\frac{\\overrightarrow{CF_2}\\cdot\\overrightarrow{CP}}{|\\overrightarrow{CF_2}||\\overrightarrow{CP}|}.$$\n\n由向量夹角余弦公式:\n\n$$\\cos\\angle F_1CP=\\cos\\angle F_2CP.$$\n\n又因为 $\\angle F_1CP,\\angle F_2CP\\in(0,\\pi)$,所以\n\n$$\\angle F_1CP=\\angle F_2CP.$$",
+          "image_paths": []
+        }
+      ],
+      "links": [],
+      "tag_chains": [
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 147,
+            "name": "MSC 26 一元实函数",
+            "sort_order": 17
+          },
+          {
+            "id": 3090,
+            "name": "切线",
+            "sort_order": 149
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 137,
+            "name": "MSC 12 域与多项式",
+            "sort_order": 7
+          },
+          {
+            "id": 5047,
+            "name": "韦达公式",
+            "sort_order": 339
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 166,
+            "name": "MSC 51 几何",
+            "sort_order": 36
+          },
+          {
+            "id": 5510,
+            "name": "圆锥曲线的焦点",
+            "sort_order": 129
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 166,
+            "name": "MSC 51 几何",
+            "sort_order": 36
+          },
+          {
+            "id": 5854,
+            "name": "椭圆（概念）",
+            "sort_order": 273
+          }
+        ],
+        [
+          {
+            "id": 206,
+            "name": "线性代数",
+            "sort_order": 12
+          },
+          {
+            "id": 2510,
+            "name": "平面与空间中的向量概述",
+            "sort_order": 8
+          },
+          {
+            "id": 6272,
+            "name": "两向量间的夹角（概念）",
+            "sort_order": 9
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 166,
+            "name": "MSC 51 几何",
+            "sort_order": 36
+          },
+          {
+            "id": 18463,
+            "name": "解析几何（概念）",
+            "sort_order": 382
+          }
+        ]
+      ],
+      "url": "/questions/425/",
+      "shared_at": "2026-12-28",
+      "shared_iso": "2026-12-28T10:41:16+08:00",
+      "created_iso": "2026-11-22T11:59:07+08:00",
+      "updated_iso": "2026-12-27T22:12:23+08:00",
+      "excerpt": "17世纪,在微积分诞生之前,求一般曲线上某一点处的切线方程是数学界的核心难题之一.1637年,法国数学家笛卡儿在《几何学》中提出了一种纯代数方法——后世称为\"笛卡儿圆法\"(又称\"法线法\"),巧妙地将求切线的问题转化为求与曲线相切的圆的圆心问题. 其基本思想如下:设光滑曲线经过点…",
+      "content_hash": "9a7d146a6ab65a5079561d084220ce3ff122914b6f204c6167d873462c503591",
+      "synced_at": "2026-12-28T10:41:16+08:00",
+      "resynced": false,
+      "sync_count": 1
+    },
+    {
       "id": 433,
       "title": "题目 #433",
       "question_type": "detailed_answer",
