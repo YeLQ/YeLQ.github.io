@@ -1,6 +1,144 @@
 {
   "questions": [
     {
+      "id": 433,
+      "title": "题目 #433",
+      "question_type": "detailed_answer",
+      "question_type_label": "解答题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
+      "originality": "非原创",
+      "source": "Mathématiques L1  Cours complet avec 1000 tests et exercices corrigés (Jean-Pierre Marco, Laurent Lazzarini)",
+      "content": "设 $X$ 为所有人的集合,$Y$ 为所有电影的集合,$p(x,y)$ 表示\"$x$ 看过 $y$\".请写出下列命题的自然语言含义,并指出哪些命题含义相同:\n\n1) $\\forall x \\in X, \\forall y \\in Y, p(x,y)$\n2) $\\forall y \\in Y, \\forall x \\in X, p(x,y)$\n3) $\\exists x \\in X, \\forall y \\in Y, p(x,y)$\n4) $\\exists y \\in Y, \\forall x \\in X, p(x,y)$\n5) $\\forall x \\in X, \\exists y \\in Y, p(x,y)$\n6) $\\exists x \\in X, \\exists y \\in Y, p(x,y)$\n7) $\\exists y \\in Y, \\exists x \\in X, p(x,y)$\n8) $\\forall y \\in Y, \\exists x \\in X, p(x,y)$",
+      "lead_in": "",
+      "conclusion": "",
+      "options": [],
+      "option_layout": "single",
+      "image_paths": [],
+      "analyses": [
+        {
+          "title": "解法1",
+          "content": "(本题解答由 AI 生成)\n\n**参考答案**:\n\n1. 所有人都看过所有电影.\n2. 所有人都看过所有电影.\n3. 存在一个人看过所有电影.\n4. 存在一部电影所有人都看过.\n5. 每个人都至少看过一部电影.\n6. 存在一个人至少看过一部电影(即有人看过电影).\n7. 存在一部电影至少被一个人看过(即有电影被人看过).\n8. 每部电影都至少被一个人看过.\n\n含义相同的命题:1 与 2;6 与 7.\n\n**详细解析**:\n\n将 $p(x,y)$ 还原为\"$x$ 看过 $y$\".\n\n1. $\\forall x \\in X, \\forall y \\in Y, p(x,y)$:对任意人 $x$ 和任意电影 $y$,都有 $x$ 看过 $y$,即\"所有人都看过所有电影\".\n\n2. $\\forall y \\in Y, \\forall x \\in X, p(x,y)$:对任意电影 $y$ 和任意人 $x$,都有 $x$ 看过 $y$,即\"所有人都看过所有电影\".\n因此 1、2 含义相同.\n\n3. $\\exists x \\in X, \\forall y \\in Y, p(x,y)$:存在一个人 $x$,对任意电影 $y$,都有 $x$ 看过 $y$,即\"存在一个人看过所有电影\".\n\n4. $\\exists y \\in Y, \\forall x \\in X, p(x,y)$:存在一部电影 $y$,对任意人 $x$,都有 $x$ 看过 $y$,即\"存在一部电影所有人都看过\".\n注意 3 与 4 不同:3 强调同一个人看完所有电影,4 强调同一部电影被所有人看过.\n\n5. $\\forall x \\in X, \\exists y \\in Y, p(x,y)$:对任意人 $x$,都存在一部电影 $y$,使得 $x$ 看过 $y$,即\"每个人都至少看过一部电影\".\n\n6. $\\exists x \\in X, \\exists y \\in Y, p(x,y)$:存在人 $x$ 和电影 $y$,使得 $x$ 看过 $y$,即\"存在一个人至少看过一部电影\".\n\n7. $\\exists y \\in Y, \\exists x \\in X, p(x,y)$:存在电影 $y$ 和人 $x$,使得 $x$ 看过 $y$,即\"存在一部电影至少被一个人看过\".\n因此 6、7 含义相同.\n\n8. $\\forall y \\in Y, \\exists x \\in X, p(x,y)$:对任意电影 $y$,都存在一个人 $x$,使得 $x$ 看过 $y$,即\"每部电影都至少被一个人看过\".\n注意 5 与 8 不同:5 是对每个人存在一部电影,8 是对每部电影存在一个人.",
+          "image_paths": []
+        }
+      ],
+      "links": [],
+      "tag_chains": [
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 4577,
+            "name": "量词的顺序",
+            "sort_order": 135
+          }
+        ],
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 4634,
+            "name": "全称量词（概念）",
+            "sort_order": 32
+          }
+        ],
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 4855,
+            "name": "逻辑等价（概念）",
+            "sort_order": 130
+          }
+        ],
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 5097,
+            "name": "存在量词（概念）",
+            "sort_order": 65
+          }
+        ],
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 5416,
+            "name": "谓词",
+            "sort_order": 124
+          }
+        ],
+        [
+          {
+            "id": 195,
+            "name": "数理逻辑",
+            "sort_order": 1
+          },
+          {
+            "id": 2071,
+            "name": "命题、联结词与量词",
+            "sort_order": 6
+          },
+          {
+            "id": 26957,
+            "name": "将语句翻译为逻辑形式",
+            "sort_order": 73
+          }
+        ]
+      ],
+      "url": "/questions/433/",
+      "shared_at": "2026-12-28",
+      "shared_iso": "2026-12-28T10:41:01+08:00",
+      "created_iso": "2026-11-28T22:13:57+08:00",
+      "updated_iso": "2026-11-28T22:16:41+08:00",
+      "excerpt": "设 为所有人的集合, 为所有电影的集合, 表示\" 看过 \".请写出下列命题的自然语言含义,并指出哪些命题含义相同: 1) 2) 3) 4) 5) 6) 7) 8)",
+      "content_hash": "b432ee993bd31f43544bdddd6652eb314bc4c6bc8353ee42d6f5ba62fa70e8b1",
+      "synced_at": "2026-12-28T10:41:01+08:00",
+      "resynced": false,
+      "sync_count": 1
+    },
+    {
       "id": 454,
       "title": "题目 #454",
       "question_type": "detailed_answer",
