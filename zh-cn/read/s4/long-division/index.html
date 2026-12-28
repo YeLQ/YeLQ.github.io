@@ -1,0 +1,1106 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 竖式除法: S4 大数: Math 3.0</title>
+<meta name="description" content="6 竖式除法 学校图书馆有 936 本新书。它们要分给学校的 6 个班，每个班分到的书必须同样多。“每个班分到多少本书？”小兰问。 本反应很快。“每个班分 100 本，”他说，“这样分出 600 本，还剩 336 本。”到现在他是对的，但他不知道剩下的 336 本该怎么办。 金拿出十进制积木：9 个百、3 个十和 6 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s4/long-division/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s4/long-division/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s4/long-division/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s4/long-division/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/css/read.css?v=9b55f3eb12">
+<link rel="stylesheet" href="/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/read/covers-b16c4a22.css">
+<script src="/read/build.js?v=e5d7709452" defer></script>
+<script src="/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/zh-cn/">首页</a></li><li><a href="/zh-cn/read/">阅读</a></li><li><a href="/zh-cn/read/s4/">S4 大数</a></li><li><span aria-current="page"><span class="num">6</span> 竖式除法</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s4/long-division/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/zh-cn/read/s4/">S4 大数</a></p><ol class="toc-list"><li class="toc-front"><a href="/zh-cn/read/s4/s4-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/zh-cn/read/s4/s4-how-to-use/#sec-s4-are-you-ready">准备好了吗？</a></li><li class="toc-front"><a href="/zh-cn/read/s4/s4-for-parents/">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/thousand-and-million/"><span class="num">1</span> 一千有多大？一百万有多大？</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/reading-big-numbers/"><span class="num">2</span> 分级读写大数</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/rounding-big-numbers/"><span class="num">3</span> 大约有多少？四舍五入</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/multiply-by-ten/"><span class="num">4</span> 乘10、100和1000</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/long-multiplication/"><span class="num">5</span> 竖式乘法</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/long-division/" aria-current="page"><span class="num">6</span> 竖式除法</a><ol><li><a href="/zh-cn/read/s4/long-division/ldiv-share/"><span class="num">6.1</span> 分百位、十位和个位</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-share/#sec-ldiv-written"><span class="num">6.2</span> 纸上的竖式除法</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-share/#sec-ldiv-zeros"><span class="num">6.3</span> 每个数位都有一个数字</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-check/"><span class="num">6.4</span> 用乘法检验</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-check/#sec-ldiv-two-digit"><span class="num">6.5</span> 除以两位数</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-check/#sec-ldiv-stories"><span class="num">6.6</span> 实际情境中的余数</a></li><li><a href="/zh-cn/read/s4/long-division/#notes">注释</a></li><li><a href="/zh-cn/read/s4/long-division/#summary">小结</a></li><li><a href="/zh-cn/read/s4/long-division/ldiv-check/#exercises-6">练习</a></li></ol></li><li class="toc-chapter"><a href="/zh-cn/read/s4/which-comes-first/"><span class="num">7</span> 先算什么？运算顺序</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/factors-and-multiples/"><span class="num">8</span> 因数和倍数</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/prime-numbers/"><span class="num">9</span> 质数：不能拆分的数</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/kilograms-litres-kilometres/"><span class="num">10</span> 千克、升和千米</a></li><li class="toc-chapter"><a href="/zh-cn/read/s4/estimate-then-compute/"><span class="num">11</span> 先估算，再计算</a></li><li class="toc-back"><a href="/zh-cn/read/s4/s4-milestone-check/">附录 A：里程碑检测</a></li><li class="toc-back"><a href="/zh-cn/read/s4/s4-how-to-use/#sec-s4-answers">附录 B：测试答案</a></li><li class="toc-index"><a href="/zh-cn/read/s4/index/">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<p class="i18n-note">此译文为草稿，审校者尚未审阅。</p>
+<h1 id="sec-long-division"><span class="num">6</span> 竖式除法</h1>
+<p>学校图书馆有 936 本新书。它们要分给学校的 6 个班，每个班分到的书必须同样多。“每个班分到多少本书？”小兰问。</p>
+<p>本反应很快。“每个班分 100 本，”他说，“这样分出 600 本，还剩 336 本。”到现在他是对的，但他不知道剩下的 336 本该怎么办。</p>
+<p>金拿出十进制积木：9 个百、3 个十和 6 个一。她摆出 6 个托盘，每个班一个，然后把积木分给它们。最后每个托盘里有 1 个百、5 个十和 6 个一，如 <a href="#fig-s4-ldiv-opening">图 6.1</a>。“每个班分到 156 本书，”她说。</p>
+<figure id="fig-s4-ldiv-opening" class="fig fig-w100">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 377.62 132.21" width="503" height="176" class="fig-img" role="img" aria-label="Left: 936 as base ten blocks, 9 hundreds, 3 tens and 6 ones. An arrow points to six trays on the right, and each tray holds 1 hundred, 5 tens and 6 ones." data-fig="s4-ldiv-opening">
+
+<metadata id="s4-ldiv-opening--m3-figure">{"name": "s4-ldiv-opening", "source": "figs/S4/s4-ldiv-opening.py", "function": "opening", "labels": ["fig:s4-ldiv-opening"], "sha256": "b77ae6e8793a988e32bb29f720ec554b7b63d050476f968c4575f731259f065c", "alt": "Left: 936 as base ten blocks, 9 hundreds, 3 tens and 6 ones. An arrow points to six trays on the right, and each tray holds 1 hundred, 5 tens and 6 ones."}</metadata>
+<defs>
+<path id="s4-ldiv-opening--font_1_26" d="M.32699586 .25636292C.2999878 .16534424 .23599243 .06430054 .102996829 .014282227 .102996829 .0022735596 .10699463-.006729126 .114990238-.01171875 .21598816 .01828003 .27799989 .060302736 .33399964 .12532044 .3959961 .19735718 .4269867 .2883606 .4269867 .36735536 .4269867 .570343 .31199647 .61035159 .23498535 .61035159 .10398865 .61035159 .049987794 .48335267 .049987794 .39735414 .049987794 .31137086 .09599304 .234375 .23199463 .234375 .2579956 .234375 .29699708 .2423706 .32699586 .25636292M.33599855 .2923584C.30299378 .27037049 .269989 .2693634 .25299073 .2693634 .15499878 .2693634 .1329956 .36535646 .1329956 .4153595 .1329956 .52534487 .1749878 .5753479 .22399903 .5753479 .2869873 .5753479 .34399415 .5413513 .34399415 .37036134 .34399415 .34835816 .34199525 .32136537 .33599855 .2923584Z"/>
+<path id="s4-ldiv-opening--font_1_20" d="M.21499634 .5753479C.2579956 .5753479 .2979889 .54933169 .2979889 .48532105 .2979889 .435318 .23999024 .35829164 .14099121 .34429933L.1459961 .31228639C.16299439 .31428529 .18099976 .31428529 .19400025 .31428529 .25099183 .31428529 .32499696 .2982788 .32499696 .18525696 .32499696 .052230836 .23599243 .025222779 .20098877 .025222779 .1499939 .025222779 .14099121 .048233034 .1289978 .0662384 .11898804 .08024597 .10598755 .09223938 .085998538 .09223938 .06498718 .09223938 .04399109 .07324219 .04399109 .057235719 .04399109 .017227173 .12799073-.009765625 .18798828-.009765625 .30699159-.009765625 .41299439 .067230228 .41299439 .19926453 .41299439 .30828858 .33099366 .34729005 .27198792 .3572998L.2709961 .3592987C.35299684 .39830018 .37599183 .4393158 .37599183 .49232484 .37599183 .52233889 .36898805 .54634097 .34498597 .57133486 .32299806 .593338 .28799439 .61035159 .23599243 .61035159 .08898926 .61035159 .04699707 .514328 .04699707 .48132325 .04699707 .46731568 .056991579 .4473114 .08099365 .4473114 .115997318 .4473114 .11999512 .48031617 .11999512 .4993286 .11999512 .56333926 .18899536 .5753479 .21499634 .5753479Z"/>
+<path id="s4-ldiv-opening--font_1_23" d="M.14399719 .3432312C.17098999 .43421937 .23498535 .53523257 .36799623 .58522036 .36799623 .597229 .3639984 .6062317 .35598756 .6112213 .25498963 .58122256 .19299317 .53923037 .13699341 .4742279 .07499695 .40222169 .04399109 .31123353 .04399109 .23223877 .04399109 .029251099 .15899658-.0107421879 .23599243-.0107421879 .36698915-.0107421879 .42099 .116241458 .42099 .20223999 .42099 .28823854 .375 .36523438 .23899842 .36523438 .21299744 .36523438 .17399597 .3572235 .14399719 .3432312M.1349945 .30723573C.16799927 .32922364 .20098877 .3302307 .21798706 .3302307 .31599427 .3302307 .33799745 .23423767 .33799745 .18423462 .33799745 .07424927 .29599 .024246216 .24699402 .024246216 .18399048 .024246216 .1269989 .058242799 .1269989 .22923279 .1269989 .25222779 .1289978 .27822877 .1349945 .30723573Z"/>
+<path id="s4-ldiv-opening--font_1_18" d="M.28799439 .12210083V.46931459C.28799439 .52934268 .2889862 .5903778 .29100038 .60339358 .29100038 .60839846 .2889862 .60839846 .2849884 .60839846 .22999573 .57437136 .1769867 .5493622 .08898926 .5083313 .09098816 .4973297 .09498596 .48731996 .10398865 .48130799 .1499939 .50032046 .17199707 .5063324 .19099427 .5063324 .20799256 .5063324 .21099854 .48231507 .21099854 .44828797V.12210083C.21099854 .03904724 .18399048 .03404236 .11399841 .031036377 .10798645 .025039673 .10798645 .004043579 .11399841-.001953125 .16299439-.0009613037 .19898987 .000045776369 .25299073 .000045776369 .30099488 .000045776369 .32499696-.0009613037 .375-.001953125 .3809967 .004043579 .3809967 .025039673 .375 .031036377 .30499269 .03404236 .28799439 .03904724 .28799439 .12210083Z"/>
+<path id="s4-ldiv-opening--font_1_22" d="M.31900025 .18902588C.31900025 .09414673 .2689972 .024246216 .20899964 .024246216 .17098999 .024246216 .1579895 .049209596 .14299011 .06918335 .12998963 .08616638 .11299133 .10115051 .09199524 .10115051 .07299805 .10115051 .053985597 .08416748 .053985597 .064193729 .053985597 .023254395 .13899231-.0107421879 .19599915-.0107421879 .31999208-.0107421879 .4079895 .08117676 .4079895 .20700073 .4079895 .30386354 .34098817 .3908081 .22898865 .3908081 .18598938 .3908081 .14898682 .38180543 .1309967 .3748169L.15098572 .54159548C.18798828 .53759768 .21998596 .53260806 .2679901 .53260806 .2979889 .53260806 .33198548 .53460696 .37298585 .53860476L.3889923 .6074219 .38198854 .6114197C.32499696 .604599 .2709961 .5996094 .21798706 .5996094 .18099976 .5996094 .14498902 .6016083 .10998535 .604599L.07598877 .31684876C.1289978 .3368225 .16699219 .3408203 .20298767 .3408203 .2679901 .3408203 .31900025 .29786683 .31900025 .18902588Z"/>
+</defs>
+<g transform="matrix(1,0,0,-1,-1.917,2.393)">
+<path d="M4.31-23.84H28.15V0H4.31Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M4.31-23.84H28.15V0H4.31Z"/>
+<g stroke-width=".24907">
+<path d="M6.72-23.84V0"/>
+<path d="M4.31-21.46H28.15"/>
+<path d="M9.1-23.84V0"/>
+<path d="M4.31-19.08H28.15"/>
+<path d="M11.48-23.84V0"/>
+<path d="M4.31-16.7H28.15"/>
+<path d="M13.86-23.84V0"/>
+<path d="M4.31-14.32H28.15"/>
+<path d="M16.24-23.84V0"/>
+<path d="M4.31-11.93H28.15"/>
+<path d="M18.62-23.84V0"/>
+<path d="M4.31-9.52H28.15"/>
+<path d="M21-23.84V0"/>
+<path d="M4.31-7.14H28.15"/>
+<path d="M23.39-23.84V0"/>
+<path d="M4.31-4.76H28.15"/>
+<path d="M25.77-23.84V0"/>
+<path d="M4.31-2.38H28.15"/>
+</g>
+</g>
+<path d="M31.35-23.84H55.19V0H31.35Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M31.35-23.84H55.19V0H31.35Z"/>
+<g stroke-width=".24907">
+<path d="M33.73-23.84V0"/>
+<path d="M31.35-21.46H55.19"/>
+<path d="M36.11-23.84V0"/>
+<path d="M31.35-19.08H55.19"/>
+<path d="M38.5-23.84V0"/>
+<path d="M31.35-16.7H55.19"/>
+<path d="M40.88-23.84V0"/>
+<path d="M31.35-14.32H55.19"/>
+<path d="M43.26-23.84V0"/>
+<path d="M31.35-11.93H55.19"/>
+<path d="M45.64-23.84V0"/>
+<path d="M31.35-9.52H55.19"/>
+<path d="M48.02-23.84V0"/>
+<path d="M31.35-7.14H55.19"/>
+<path d="M50.4-23.84V0"/>
+<path d="M31.35-4.76H55.19"/>
+<path d="M52.78-23.84V0"/>
+<path d="M31.35-2.38H55.19"/>
+</g>
+</g>
+<path d="M58.37-23.84H82.21V0H58.37Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M58.37-23.84H82.21V0H58.37Z"/>
+<g stroke-width=".24907">
+<path d="M60.75-23.84V0"/>
+<path d="M58.37-21.46H82.21"/>
+<path d="M63.13-23.84V0"/>
+<path d="M58.37-19.08H82.21"/>
+<path d="M65.51-23.84V0"/>
+<path d="M58.37-16.7H82.21"/>
+<path d="M67.89-23.84V0"/>
+<path d="M58.37-14.32H82.21"/>
+<path d="M70.27-23.84V0"/>
+<path d="M58.37-11.93H82.21"/>
+<path d="M72.65-23.84V0"/>
+<path d="M58.37-9.52H82.21"/>
+<path d="M75.03-23.84V0"/>
+<path d="M58.37-7.14H82.21"/>
+<path d="M77.44-23.84V0"/>
+<path d="M58.37-4.76H82.21"/>
+<path d="M79.82-23.84V0"/>
+<path d="M58.37-2.38H82.21"/>
+</g>
+</g>
+<path d="M4.31-50.85H28.15V-27.01H4.31Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M4.31-50.85H28.15V-27.01H4.31Z"/>
+<g stroke-width=".24907">
+<path d="M6.72-50.85V-27.01"/>
+<path d="M4.31-48.47H28.15"/>
+<path d="M9.1-50.85V-27.01"/>
+<path d="M4.31-46.09H28.15"/>
+<path d="M11.48-50.85V-27.01"/>
+<path d="M4.31-43.71H28.15"/>
+<path d="M13.86-50.85V-27.01"/>
+<path d="M4.31-41.33H28.15"/>
+<path d="M16.24-50.85V-27.01"/>
+<path d="M4.31-38.95H28.15"/>
+<path d="M18.62-50.85V-27.01"/>
+<path d="M4.31-36.57H28.15"/>
+<path d="M21-50.85V-27.01"/>
+<path d="M4.31-34.19H28.15"/>
+<path d="M23.39-50.85V-27.01"/>
+<path d="M4.31-31.78H28.15"/>
+<path d="M25.77-50.85V-27.01"/>
+<path d="M4.31-29.4H28.15"/>
+</g>
+</g>
+<path d="M31.35-50.85H55.19V-27.01H31.35Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M31.35-50.85H55.19V-27.01H31.35Z"/>
+<g stroke-width=".24907">
+<path d="M33.73-50.85V-27.01"/>
+<path d="M31.35-48.47H55.19"/>
+<path d="M36.11-50.85V-27.01"/>
+<path d="M31.35-46.09H55.19"/>
+<path d="M38.5-50.85V-27.01"/>
+<path d="M31.35-43.71H55.19"/>
+<path d="M40.88-50.85V-27.01"/>
+<path d="M31.35-41.33H55.19"/>
+<path d="M43.26-50.85V-27.01"/>
+<path d="M31.35-38.95H55.19"/>
+<path d="M45.64-50.85V-27.01"/>
+<path d="M31.35-36.57H55.19"/>
+<path d="M48.02-50.85V-27.01"/>
+<path d="M31.35-34.19H55.19"/>
+<path d="M50.4-50.85V-27.01"/>
+<path d="M31.35-31.78H55.19"/>
+<path d="M52.78-50.85V-27.01"/>
+<path d="M31.35-29.4H55.19"/>
+</g>
+</g>
+<path d="M58.37-50.85H82.21V-27.01H58.37Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M58.37-50.85H82.21V-27.01H58.37Z"/>
+<g stroke-width=".24907">
+<path d="M60.75-50.85V-27.01"/>
+<path d="M58.37-48.47H82.21"/>
+<path d="M63.13-50.85V-27.01"/>
+<path d="M58.37-46.09H82.21"/>
+<path d="M65.51-50.85V-27.01"/>
+<path d="M58.37-43.71H82.21"/>
+<path d="M67.89-50.85V-27.01"/>
+<path d="M58.37-41.33H82.21"/>
+<path d="M70.27-50.85V-27.01"/>
+<path d="M58.37-38.95H82.21"/>
+<path d="M72.65-50.85V-27.01"/>
+<path d="M58.37-36.57H82.21"/>
+<path d="M75.03-50.85V-27.01"/>
+<path d="M58.37-34.19H82.21"/>
+<path d="M77.44-50.85V-27.01"/>
+<path d="M58.37-31.78H82.21"/>
+<path d="M79.82-50.85V-27.01"/>
+<path d="M58.37-29.4H82.21"/>
+</g>
+</g>
+<path d="M4.31-77.87H28.15V-54.03H4.31Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M4.31-77.87H28.15V-54.03H4.31Z"/>
+<g stroke-width=".24907">
+<path d="M6.72-77.87V-54.03"/>
+<path d="M4.31-75.49H28.15"/>
+<path d="M9.1-77.87V-54.03"/>
+<path d="M4.31-73.11H28.15"/>
+<path d="M11.48-77.87V-54.03"/>
+<path d="M4.31-70.73H28.15"/>
+<path d="M13.86-77.87V-54.03"/>
+<path d="M4.31-68.34H28.15"/>
+<path d="M16.24-77.87V-54.03"/>
+<path d="M4.31-65.96H28.15"/>
+<path d="M18.62-77.87V-54.03"/>
+<path d="M4.31-63.58H28.15"/>
+<path d="M21-77.87V-54.03"/>
+<path d="M4.31-61.2H28.15"/>
+<path d="M23.39-77.87V-54.03"/>
+<path d="M4.31-58.82H28.15"/>
+<path d="M25.77-77.87V-54.03"/>
+<path d="M4.31-56.41H28.15"/>
+</g>
+</g>
+<path d="M31.35-77.87H55.19V-54.03H31.35Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M31.35-77.87H55.19V-54.03H31.35Z"/>
+<g stroke-width=".24907">
+<path d="M33.73-77.87V-54.03"/>
+<path d="M31.35-75.49H55.19"/>
+<path d="M36.11-77.87V-54.03"/>
+<path d="M31.35-73.11H55.19"/>
+<path d="M38.5-77.87V-54.03"/>
+<path d="M31.35-70.73H55.19"/>
+<path d="M40.88-77.87V-54.03"/>
+<path d="M31.35-68.34H55.19"/>
+<path d="M43.26-77.87V-54.03"/>
+<path d="M31.35-65.96H55.19"/>
+<path d="M45.64-77.87V-54.03"/>
+<path d="M31.35-63.58H55.19"/>
+<path d="M48.02-77.87V-54.03"/>
+<path d="M31.35-61.2H55.19"/>
+<path d="M50.4-77.87V-54.03"/>
+<path d="M31.35-58.82H55.19"/>
+<path d="M52.78-77.87V-54.03"/>
+<path d="M31.35-56.41H55.19"/>
+</g>
+</g>
+<path d="M58.37-77.87H82.21V-54.03H58.37Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M58.37-77.87H82.21V-54.03H58.37Z"/>
+<g stroke-width=".24907">
+<path d="M60.75-77.87V-54.03"/>
+<path d="M58.37-75.49H82.21"/>
+<path d="M63.13-77.87V-54.03"/>
+<path d="M58.37-73.11H82.21"/>
+<path d="M65.51-77.87V-54.03"/>
+<path d="M58.37-70.73H82.21"/>
+<path d="M67.89-77.87V-54.03"/>
+<path d="M58.37-68.34H82.21"/>
+<path d="M70.27-77.87V-54.03"/>
+<path d="M58.37-65.96H82.21"/>
+<path d="M72.65-77.87V-54.03"/>
+<path d="M58.37-63.58H82.21"/>
+<path d="M75.03-77.87V-54.03"/>
+<path d="M58.37-61.2H82.21"/>
+<path d="M77.44-77.87V-54.03"/>
+<path d="M58.37-58.82H82.21"/>
+<path d="M79.82-77.87V-54.03"/>
+<path d="M58.37-56.41H82.21"/>
+</g>
+</g>
+<path d="M88.02-50.85H90.4V-27.01H88.02Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M88.02-50.85H90.4V-27.01H88.02Z"/>
+<g stroke-width=".24907">
+<path d="M88.02-48.47H90.4"/>
+<path d="M88.02-46.09H90.4"/>
+<path d="M88.02-43.71H90.4"/>
+<path d="M88.02-41.33H90.4"/>
+<path d="M88.02-38.95H90.4"/>
+<path d="M88.02-36.57H90.4"/>
+<path d="M88.02-34.19H90.4"/>
+<path d="M88.02-31.78H90.4"/>
+<path d="M88.02-29.4H90.4"/>
+</g>
+</g>
+<path d="M91.59-50.85H94V-27.01H91.59Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M91.59-50.85H94V-27.01H91.59Z"/>
+<g stroke-width=".24907">
+<path d="M91.59-48.47H94"/>
+<path d="M91.59-46.09H94"/>
+<path d="M91.59-43.71H94"/>
+<path d="M91.59-41.33H94"/>
+<path d="M91.59-38.95H94"/>
+<path d="M91.59-36.57H94"/>
+<path d="M91.59-34.19H94"/>
+<path d="M91.59-31.78H94"/>
+<path d="M91.59-29.4H94"/>
+</g>
+</g>
+<path d="M95.19-50.85H97.57V-27.01H95.19Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M95.19-50.85H97.57V-27.01H95.19Z"/>
+<g stroke-width=".24907">
+<path d="M95.19-48.47H97.57"/>
+<path d="M95.19-46.09H97.57"/>
+<path d="M95.19-43.71H97.57"/>
+<path d="M95.19-41.33H97.57"/>
+<path d="M95.19-38.95H97.57"/>
+<path d="M95.19-36.57H97.57"/>
+<path d="M95.19-34.19H97.57"/>
+<path d="M95.19-31.78H97.57"/>
+<path d="M95.19-29.4H97.57"/>
+</g>
+</g>
+<path d="M99.95-50.85H102.33V-48.47H99.95Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M99.95-50.85H102.33V-48.47H99.95Z"/>
+<path d="M99.95-47.28H102.33V-44.9H99.95Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M99.95-47.28H102.33V-44.9H99.95Z"/>
+<path d="M99.95-43.71H102.33V-41.33H99.95Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M99.95-43.71H102.33V-41.33H99.95Z"/>
+<path d="M99.95-40.14H102.33V-37.76H99.95Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M99.95-40.14H102.33V-37.76H99.95Z"/>
+<path d="M99.95-36.57H102.33V-34.19H99.95Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M99.95-36.57H102.33V-34.19H99.95Z"/>
+<path d="M103.52-50.85H105.9V-48.47H103.52Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".5579" d="M103.52-50.85H105.9V-48.47H103.52Z"/>
+<path stroke-width=".89664" d="M139.41-60.92H168.23"/>
+</g>
+</g>
+<g transform="matrix(1,0,0,-1,164.377,63.31)">
+<path d="M3.67 0 1.37 .84497 2.15 0 1.37-.84497Z" fill="#1f2328"/>
+<path stroke-width=".82547" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M3.67 0 1.37 .84497 2.15 0 1.37-.84497Z"/>
+</g>
+<g transform="matrix(1,0,0,-1,-1.917,2.393)">
+<path d="M238.48-58.28 239.59-58.14 240.61-57.71 241.49-57.03 242.17-56.16 242.56-55.13 242.73-54.03V-29.68L242.56-28.57 242.17-27.55 241.49-26.67 240.61-25.99 239.59-25.57 238.48-25.43H186.04L184.93-25.57 183.91-25.99 183.04-26.67 182.35-27.55 181.93-28.57 181.79-29.68V-54.03L181.93-55.13 182.35-56.16 183.04-57.03 183.91-57.71 184.93-58.14 186.04-58.28Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M238.48-58.28 239.59-58.14 240.61-57.71 241.49-57.03 242.17-56.16 242.56-55.13 242.73-54.03V-29.68L242.56-28.57 242.17-27.55 241.49-26.67 240.61-25.99 239.59-25.57 238.48-25.43H186.04L184.93-25.57 183.91-25.99 183.04-26.67 182.35-27.55 181.93-28.57 181.79-29.68V-54.03L181.93-55.13 182.35-56.16 183.04-57.03 183.91-57.71 184.93-58.14 186.04-58.28Z"/>
+<path d="M185.5-54.03H209.34V-30.19H185.5Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M185.5-54.03H209.34V-30.19H185.5Z"/>
+<g stroke-width=".24907">
+<path d="M187.88-54.03V-30.19"/>
+<path d="M185.5-51.65H209.34"/>
+<path d="M190.26-54.03V-30.19"/>
+<path d="M185.5-49.27H209.34"/>
+<path d="M192.65-54.03V-30.19"/>
+<path d="M185.5-46.89H209.34"/>
+<path d="M195.05-54.03V-30.19"/>
+<path d="M185.5-44.5H209.34"/>
+<path d="M197.44-54.03V-30.19"/>
+<path d="M185.5-42.12H209.34"/>
+<path d="M199.82-54.03V-30.19"/>
+<path d="M185.5-39.74H209.34"/>
+<path d="M202.2-54.03V-30.19"/>
+<path d="M185.5-37.36H209.34"/>
+<path d="M204.58-54.03V-30.19"/>
+<path d="M185.5-34.98H209.34"/>
+<path d="M206.96-54.03V-30.19"/>
+<path d="M185.5-32.57H209.34"/>
+</g>
+</g>
+<path d="M211.72-54.03H214.1V-30.19H211.72Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M211.72-54.03H214.1V-30.19H211.72Z"/>
+<g stroke-width=".24907">
+<path d="M211.72-51.65H214.1"/>
+<path d="M211.72-49.27H214.1"/>
+<path d="M211.72-46.89H214.1"/>
+<path d="M211.72-44.5H214.1"/>
+<path d="M211.72-42.12H214.1"/>
+<path d="M211.72-39.74H214.1"/>
+<path d="M211.72-37.36H214.1"/>
+<path d="M211.72-34.98H214.1"/>
+<path d="M211.72-32.57H214.1"/>
+</g>
+</g>
+<path d="M215.29-54.03H217.68V-30.19H215.29Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M215.29-54.03H217.68V-30.19H215.29Z"/>
+<g stroke-width=".24907">
+<path d="M215.29-51.65H217.68"/>
+<path d="M215.29-49.27H217.68"/>
+<path d="M215.29-46.89H217.68"/>
+<path d="M215.29-44.5H217.68"/>
+<path d="M215.29-42.12H217.68"/>
+<path d="M215.29-39.74H217.68"/>
+<path d="M215.29-37.36H217.68"/>
+<path d="M215.29-34.98H217.68"/>
+<path d="M215.29-32.57H217.68"/>
+</g>
+</g>
+<path d="M218.89-54.03H221.28V-30.19H218.89Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M218.89-54.03H221.28V-30.19H218.89Z"/>
+<g stroke-width=".24907">
+<path d="M218.89-51.65H221.28"/>
+<path d="M218.89-49.27H221.28"/>
+<path d="M218.89-46.89H221.28"/>
+<path d="M218.89-44.5H221.28"/>
+<path d="M218.89-42.12H221.28"/>
+<path d="M218.89-39.74H221.28"/>
+<path d="M218.89-37.36H221.28"/>
+<path d="M218.89-34.98H221.28"/>
+<path d="M218.89-32.57H221.28"/>
+</g>
+</g>
+<path d="M222.47-54.03H224.85V-30.19H222.47Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M222.47-54.03H224.85V-30.19H222.47Z"/>
+<g stroke-width=".24907">
+<path d="M222.47-51.65H224.85"/>
+<path d="M222.47-49.27H224.85"/>
+<path d="M222.47-46.89H224.85"/>
+<path d="M222.47-44.5H224.85"/>
+<path d="M222.47-42.12H224.85"/>
+<path d="M222.47-39.74H224.85"/>
+<path d="M222.47-37.36H224.85"/>
+<path d="M222.47-34.98H224.85"/>
+<path d="M222.47-32.57H224.85"/>
+</g>
+</g>
+<path d="M226.04-54.03H228.42V-30.19H226.04Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M226.04-54.03H228.42V-30.19H226.04Z"/>
+<g stroke-width=".24907">
+<path d="M226.04-51.65H228.42"/>
+<path d="M226.04-49.27H228.42"/>
+<path d="M226.04-46.89H228.42"/>
+<path d="M226.04-44.5H228.42"/>
+<path d="M226.04-42.12H228.42"/>
+<path d="M226.04-39.74H228.42"/>
+<path d="M226.04-37.36H228.42"/>
+<path d="M226.04-34.98H228.42"/>
+<path d="M226.04-32.57H228.42"/>
+</g>
+</g>
+<path d="M230.8-54.03H233.18V-51.65H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-54.03H233.18V-51.65H230.8Z"/>
+<path d="M230.8-50.46H233.18V-48.08H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-50.46H233.18V-48.08H230.8Z"/>
+<path d="M230.8-46.89H233.18V-44.5H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-46.89H233.18V-44.5H230.8Z"/>
+<path d="M234.37-54.03H236.75V-51.65H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-54.03H236.75V-51.65H234.37Z"/>
+<path d="M234.37-50.46H236.75V-48.08H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-50.46H236.75V-48.08H234.37Z"/>
+<path d="M234.37-46.89H236.75V-44.5H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-46.89H236.75V-44.5H234.37Z"/>
+<path d="M305.78-58.28 306.85-58.14 307.87-57.71 308.75-57.03 309.43-56.16 309.86-55.13 310-54.03V-29.68L309.86-28.57 309.43-27.55 308.75-26.67 307.87-25.99 306.85-25.57 305.78-25.43H253.31L252.23-25.57 251.21-25.99 250.33-26.67 249.65-27.55 249.23-28.57 249.08-29.68V-54.03L249.23-55.13 249.65-56.16 250.33-57.03 251.21-57.71 252.23-58.14 253.31-58.28Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M305.78-58.28 306.85-58.14 307.87-57.71 308.75-57.03 309.43-56.16 309.86-55.13 310-54.03V-29.68L309.86-28.57 309.43-27.55 308.75-26.67 307.87-25.99 306.85-25.57 305.78-25.43H253.31L252.23-25.57 251.21-25.99 250.33-26.67 249.65-27.55 249.23-28.57 249.08-29.68V-54.03L249.23-55.13 249.65-56.16 250.33-57.03 251.21-57.71 252.23-58.14 253.31-58.28Z"/>
+<path d="M252.8-54.03H276.64V-30.19H252.8Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M252.8-54.03H276.64V-30.19H252.8Z"/>
+<g stroke-width=".24907">
+<path d="M255.18-54.03V-30.19"/>
+<path d="M252.8-51.65H276.64"/>
+<path d="M257.56-54.03V-30.19"/>
+<path d="M252.8-49.27H276.64"/>
+<path d="M259.94-54.03V-30.19"/>
+<path d="M252.8-46.89H276.64"/>
+<path d="M262.32-54.03V-30.19"/>
+<path d="M252.8-44.5H276.64"/>
+<path d="M264.7-54.03V-30.19"/>
+<path d="M252.8-42.12H276.64"/>
+<path d="M267.08-54.03V-30.19"/>
+<path d="M252.8-39.74H276.64"/>
+<path d="M269.46-54.03V-30.19"/>
+<path d="M252.8-37.36H276.64"/>
+<path d="M271.85-54.03V-30.19"/>
+<path d="M252.8-34.98H276.64"/>
+<path d="M274.26-54.03V-30.19"/>
+<path d="M252.8-32.57H276.64"/>
+</g>
+</g>
+<path d="M279.02-54.03H281.4V-30.19H279.02Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M279.02-54.03H281.4V-30.19H279.02Z"/>
+<g stroke-width=".24907">
+<path d="M279.02-51.65H281.4"/>
+<path d="M279.02-49.27H281.4"/>
+<path d="M279.02-46.89H281.4"/>
+<path d="M279.02-44.5H281.4"/>
+<path d="M279.02-42.12H281.4"/>
+<path d="M279.02-39.74H281.4"/>
+<path d="M279.02-37.36H281.4"/>
+<path d="M279.02-34.98H281.4"/>
+<path d="M279.02-32.57H281.4"/>
+</g>
+</g>
+<path d="M282.59-54.03H284.97V-30.19H282.59Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M282.59-54.03H284.97V-30.19H282.59Z"/>
+<g stroke-width=".24907">
+<path d="M282.59-51.65H284.97"/>
+<path d="M282.59-49.27H284.97"/>
+<path d="M282.59-46.89H284.97"/>
+<path d="M282.59-44.5H284.97"/>
+<path d="M282.59-42.12H284.97"/>
+<path d="M282.59-39.74H284.97"/>
+<path d="M282.59-37.36H284.97"/>
+<path d="M282.59-34.98H284.97"/>
+<path d="M282.59-32.57H284.97"/>
+</g>
+</g>
+<path d="M286.16-54.03H288.54V-30.19H286.16Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M286.16-54.03H288.54V-30.19H286.16Z"/>
+<g stroke-width=".24907">
+<path d="M286.16-51.65H288.54"/>
+<path d="M286.16-49.27H288.54"/>
+<path d="M286.16-46.89H288.54"/>
+<path d="M286.16-44.5H288.54"/>
+<path d="M286.16-42.12H288.54"/>
+<path d="M286.16-39.74H288.54"/>
+<path d="M286.16-37.36H288.54"/>
+<path d="M286.16-34.98H288.54"/>
+<path d="M286.16-32.57H288.54"/>
+</g>
+</g>
+<path d="M289.73-54.03H292.11V-30.19H289.73Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M289.73-54.03H292.11V-30.19H289.73Z"/>
+<g stroke-width=".24907">
+<path d="M289.73-51.65H292.11"/>
+<path d="M289.73-49.27H292.11"/>
+<path d="M289.73-46.89H292.11"/>
+<path d="M289.73-44.5H292.11"/>
+<path d="M289.73-42.12H292.11"/>
+<path d="M289.73-39.74H292.11"/>
+<path d="M289.73-37.36H292.11"/>
+<path d="M289.73-34.98H292.11"/>
+<path d="M289.73-32.57H292.11"/>
+</g>
+</g>
+<path d="M293.3-54.03H295.69V-30.19H293.3Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M293.3-54.03H295.69V-30.19H293.3Z"/>
+<g stroke-width=".24907">
+<path d="M293.3-51.65H295.69"/>
+<path d="M293.3-49.27H295.69"/>
+<path d="M293.3-46.89H295.69"/>
+<path d="M293.3-44.5H295.69"/>
+<path d="M293.3-42.12H295.69"/>
+<path d="M293.3-39.74H295.69"/>
+<path d="M293.3-37.36H295.69"/>
+<path d="M293.3-34.98H295.69"/>
+<path d="M293.3-32.57H295.69"/>
+</g>
+</g>
+<path d="M298.1-54.03H300.48V-51.65H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-54.03H300.48V-51.65H298.1Z"/>
+<path d="M298.1-50.46H300.48V-48.08H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-50.46H300.48V-48.08H298.1Z"/>
+<path d="M298.1-46.89H300.48V-44.5H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-46.89H300.48V-44.5H298.1Z"/>
+<path d="M301.67-54.03H304.05V-51.65H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-54.03H304.05V-51.65H301.67Z"/>
+<path d="M301.67-50.46H304.05V-48.08H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-50.46H304.05V-48.08H301.67Z"/>
+<path d="M301.67-46.89H304.05V-44.5H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-46.89H304.05V-44.5H301.67Z"/>
+<path d="M373.04-58.28 374.15-58.14 375.17-57.71 376.05-57.03 376.73-56.16 377.15-55.13 377.3-54.03V-29.68L377.15-28.57 376.73-27.55 376.05-26.67 375.17-25.99 374.15-25.57 373.04-25.43H320.6L319.5-25.57 318.48-25.99 317.6-26.67 316.92-27.55 316.49-28.57 316.35-29.68V-54.03L316.49-55.13 316.92-56.16 317.6-57.03 318.48-57.71 319.5-58.14 320.6-58.28Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M373.04-58.28 374.15-58.14 375.17-57.71 376.05-57.03 376.73-56.16 377.15-55.13 377.3-54.03V-29.68L377.15-28.57 376.73-27.55 376.05-26.67 375.17-25.99 374.15-25.57 373.04-25.43H320.6L319.5-25.57 318.48-25.99 317.6-26.67 316.92-27.55 316.49-28.57 316.35-29.68V-54.03L316.49-55.13 316.92-56.16 317.6-57.03 318.48-57.71 319.5-58.14 320.6-58.28Z"/>
+<path d="M320.06-54.03H343.9V-30.19H320.06Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M320.06-54.03H343.9V-30.19H320.06Z"/>
+<g stroke-width=".24907">
+<path d="M322.44-54.03V-30.19"/>
+<path d="M320.06-51.65H343.9"/>
+<path d="M324.83-54.03V-30.19"/>
+<path d="M320.06-49.27H343.9"/>
+<path d="M327.21-54.03V-30.19"/>
+<path d="M320.06-46.89H343.9"/>
+<path d="M329.62-54.03V-30.19"/>
+<path d="M320.06-44.5H343.9"/>
+<path d="M332-54.03V-30.19"/>
+<path d="M320.06-42.12H343.9"/>
+<path d="M334.38-54.03V-30.19"/>
+<path d="M320.06-39.74H343.9"/>
+<path d="M336.76-54.03V-30.19"/>
+<path d="M320.06-37.36H343.9"/>
+<path d="M339.14-54.03V-30.19"/>
+<path d="M320.06-34.98H343.9"/>
+<path d="M341.52-54.03V-30.19"/>
+<path d="M320.06-32.57H343.9"/>
+</g>
+</g>
+<path d="M346.28-54.03H348.67V-30.19H346.28Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M346.28-54.03H348.67V-30.19H346.28Z"/>
+<g stroke-width=".24907">
+<path d="M346.28-51.65H348.67"/>
+<path d="M346.28-49.27H348.67"/>
+<path d="M346.28-46.89H348.67"/>
+<path d="M346.28-44.5H348.67"/>
+<path d="M346.28-42.12H348.67"/>
+<path d="M346.28-39.74H348.67"/>
+<path d="M346.28-37.36H348.67"/>
+<path d="M346.28-34.98H348.67"/>
+<path d="M346.28-32.57H348.67"/>
+</g>
+</g>
+<path d="M349.86-54.03H352.27V-30.19H349.86Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M349.86-54.03H352.27V-30.19H349.86Z"/>
+<g stroke-width=".24907">
+<path d="M349.86-51.65H352.27"/>
+<path d="M349.86-49.27H352.27"/>
+<path d="M349.86-46.89H352.27"/>
+<path d="M349.86-44.5H352.27"/>
+<path d="M349.86-42.12H352.27"/>
+<path d="M349.86-39.74H352.27"/>
+<path d="M349.86-37.36H352.27"/>
+<path d="M349.86-34.98H352.27"/>
+<path d="M349.86-32.57H352.27"/>
+</g>
+</g>
+<path d="M353.46-54.03H355.84V-30.19H353.46Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M353.46-54.03H355.84V-30.19H353.46Z"/>
+<g stroke-width=".24907">
+<path d="M353.46-51.65H355.84"/>
+<path d="M353.46-49.27H355.84"/>
+<path d="M353.46-46.89H355.84"/>
+<path d="M353.46-44.5H355.84"/>
+<path d="M353.46-42.12H355.84"/>
+<path d="M353.46-39.74H355.84"/>
+<path d="M353.46-37.36H355.84"/>
+<path d="M353.46-34.98H355.84"/>
+<path d="M353.46-32.57H355.84"/>
+</g>
+</g>
+<path d="M357.03-54.03H359.41V-30.19H357.03Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M357.03-54.03H359.41V-30.19H357.03Z"/>
+<g stroke-width=".24907">
+<path d="M357.03-51.65H359.41"/>
+<path d="M357.03-49.27H359.41"/>
+<path d="M357.03-46.89H359.41"/>
+<path d="M357.03-44.5H359.41"/>
+<path d="M357.03-42.12H359.41"/>
+<path d="M357.03-39.74H359.41"/>
+<path d="M357.03-37.36H359.41"/>
+<path d="M357.03-34.98H359.41"/>
+<path d="M357.03-32.57H359.41"/>
+</g>
+</g>
+<path d="M360.6-54.03H362.98V-30.19H360.6Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M360.6-54.03H362.98V-30.19H360.6Z"/>
+<g stroke-width=".24907">
+<path d="M360.6-51.65H362.98"/>
+<path d="M360.6-49.27H362.98"/>
+<path d="M360.6-46.89H362.98"/>
+<path d="M360.6-44.5H362.98"/>
+<path d="M360.6-42.12H362.98"/>
+<path d="M360.6-39.74H362.98"/>
+<path d="M360.6-37.36H362.98"/>
+<path d="M360.6-34.98H362.98"/>
+<path d="M360.6-32.57H362.98"/>
+</g>
+</g>
+<path d="M365.36-54.03H367.74V-51.65H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-54.03H367.74V-51.65H365.36Z"/>
+<path d="M365.36-50.46H367.74V-48.08H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-50.46H367.74V-48.08H365.36Z"/>
+<path d="M365.36-46.89H367.74V-44.5H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-46.89H367.74V-44.5H365.36Z"/>
+<path d="M368.93-54.03H371.31V-51.65H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-54.03H371.31V-51.65H368.93Z"/>
+<path d="M368.93-50.46H371.31V-48.08H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-50.46H371.31V-48.08H368.93Z"/>
+<path d="M368.93-46.89H371.31V-44.5H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-46.89H371.31V-44.5H368.93Z"/>
+<path d="M238.48-112.31 239.59-112.17 240.61-111.74 241.49-111.06 242.17-110.18 242.56-109.16 242.73-108.09V-83.71L242.56-82.6 242.17-81.58 241.49-80.7 240.61-80.02 239.59-79.63 238.48-79.46H186.04L184.93-79.63 183.91-80.02 183.04-80.7 182.35-81.58 181.93-82.6 181.79-83.71V-108.09L181.93-109.16 182.35-110.18 183.04-111.06 183.91-111.74 184.93-112.17 186.04-112.31Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M238.48-112.31 239.59-112.17 240.61-111.74 241.49-111.06 242.17-110.18 242.56-109.16 242.73-108.09V-83.71L242.56-82.6 242.17-81.58 241.49-80.7 240.61-80.02 239.59-79.63 238.48-79.46H186.04L184.93-79.63 183.91-80.02 183.04-80.7 182.35-81.58 181.93-82.6 181.79-83.71V-108.09L181.93-109.16 182.35-110.18 183.04-111.06 183.91-111.74 184.93-112.17 186.04-112.31Z"/>
+<path d="M185.5-108.09H209.34V-84.25H185.5Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M185.5-108.09H209.34V-84.25H185.5Z"/>
+<g stroke-width=".24907">
+<path d="M187.88-108.09V-84.25"/>
+<path d="M185.5-105.71H209.34"/>
+<path d="M190.26-108.09V-84.25"/>
+<path d="M185.5-103.3H209.34"/>
+<path d="M192.65-108.09V-84.25"/>
+<path d="M185.5-100.91H209.34"/>
+<path d="M195.05-108.09V-84.25"/>
+<path d="M185.5-98.53H209.34"/>
+<path d="M197.44-108.09V-84.25"/>
+<path d="M185.5-96.15H209.34"/>
+<path d="M199.82-108.09V-84.25"/>
+<path d="M185.5-93.77H209.34"/>
+<path d="M202.2-108.09V-84.25"/>
+<path d="M185.5-91.39H209.34"/>
+<path d="M204.58-108.09V-84.25"/>
+<path d="M185.5-89.01H209.34"/>
+<path d="M206.96-108.09V-84.25"/>
+<path d="M185.5-86.63H209.34"/>
+</g>
+</g>
+<path d="M211.72-108.09H214.1V-84.25H211.72Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M211.72-108.09H214.1V-84.25H211.72Z"/>
+<g stroke-width=".24907">
+<path d="M211.72-105.71H214.1"/>
+<path d="M211.72-103.3H214.1"/>
+<path d="M211.72-100.91H214.1"/>
+<path d="M211.72-98.53H214.1"/>
+<path d="M211.72-96.15H214.1"/>
+<path d="M211.72-93.77H214.1"/>
+<path d="M211.72-91.39H214.1"/>
+<path d="M211.72-89.01H214.1"/>
+<path d="M211.72-86.63H214.1"/>
+</g>
+</g>
+<path d="M215.29-108.09H217.68V-84.25H215.29Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M215.29-108.09H217.68V-84.25H215.29Z"/>
+<g stroke-width=".24907">
+<path d="M215.29-105.71H217.68"/>
+<path d="M215.29-103.3H217.68"/>
+<path d="M215.29-100.91H217.68"/>
+<path d="M215.29-98.53H217.68"/>
+<path d="M215.29-96.15H217.68"/>
+<path d="M215.29-93.77H217.68"/>
+<path d="M215.29-91.39H217.68"/>
+<path d="M215.29-89.01H217.68"/>
+<path d="M215.29-86.63H217.68"/>
+</g>
+</g>
+<path d="M218.89-108.09H221.28V-84.25H218.89Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M218.89-108.09H221.28V-84.25H218.89Z"/>
+<g stroke-width=".24907">
+<path d="M218.89-105.71H221.28"/>
+<path d="M218.89-103.3H221.28"/>
+<path d="M218.89-100.91H221.28"/>
+<path d="M218.89-98.53H221.28"/>
+<path d="M218.89-96.15H221.28"/>
+<path d="M218.89-93.77H221.28"/>
+<path d="M218.89-91.39H221.28"/>
+<path d="M218.89-89.01H221.28"/>
+<path d="M218.89-86.63H221.28"/>
+</g>
+</g>
+<path d="M222.47-108.09H224.85V-84.25H222.47Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M222.47-108.09H224.85V-84.25H222.47Z"/>
+<g stroke-width=".24907">
+<path d="M222.47-105.71H224.85"/>
+<path d="M222.47-103.3H224.85"/>
+<path d="M222.47-100.91H224.85"/>
+<path d="M222.47-98.53H224.85"/>
+<path d="M222.47-96.15H224.85"/>
+<path d="M222.47-93.77H224.85"/>
+<path d="M222.47-91.39H224.85"/>
+<path d="M222.47-89.01H224.85"/>
+<path d="M222.47-86.63H224.85"/>
+</g>
+</g>
+<path d="M226.04-108.09H228.42V-84.25H226.04Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M226.04-108.09H228.42V-84.25H226.04Z"/>
+<g stroke-width=".24907">
+<path d="M226.04-105.71H228.42"/>
+<path d="M226.04-103.3H228.42"/>
+<path d="M226.04-100.91H228.42"/>
+<path d="M226.04-98.53H228.42"/>
+<path d="M226.04-96.15H228.42"/>
+<path d="M226.04-93.77H228.42"/>
+<path d="M226.04-91.39H228.42"/>
+<path d="M226.04-89.01H228.42"/>
+<path d="M226.04-86.63H228.42"/>
+</g>
+</g>
+<path d="M230.8-108.09H233.18V-105.71H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-108.09H233.18V-105.71H230.8Z"/>
+<path d="M230.8-104.52H233.18V-102.11H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-104.52H233.18V-102.11H230.8Z"/>
+<path d="M230.8-100.91H233.18V-98.53H230.8Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M230.8-100.91H233.18V-98.53H230.8Z"/>
+<path d="M234.37-108.09H236.75V-105.71H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-108.09H236.75V-105.71H234.37Z"/>
+<path d="M234.37-104.52H236.75V-102.11H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-104.52H236.75V-102.11H234.37Z"/>
+<path d="M234.37-100.91H236.75V-98.53H234.37Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M234.37-100.91H236.75V-98.53H234.37Z"/>
+<path d="M305.78-112.31 306.85-112.17 307.87-111.74 308.75-111.06 309.43-110.18 309.86-109.16 310-108.09V-83.71L309.86-82.6 309.43-81.58 308.75-80.7 307.87-80.02 306.85-79.63 305.78-79.46H253.31L252.23-79.63 251.21-80.02 250.33-80.7 249.65-81.58 249.23-82.6 249.08-83.71V-108.09L249.23-109.16 249.65-110.18 250.33-111.06 251.21-111.74 252.23-112.17 253.31-112.31Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M305.78-112.31 306.85-112.17 307.87-111.74 308.75-111.06 309.43-110.18 309.86-109.16 310-108.09V-83.71L309.86-82.6 309.43-81.58 308.75-80.7 307.87-80.02 306.85-79.63 305.78-79.46H253.31L252.23-79.63 251.21-80.02 250.33-80.7 249.65-81.58 249.23-82.6 249.08-83.71V-108.09L249.23-109.16 249.65-110.18 250.33-111.06 251.21-111.74 252.23-112.17 253.31-112.31Z"/>
+<path d="M252.8-108.09H276.64V-84.25H252.8Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M252.8-108.09H276.64V-84.25H252.8Z"/>
+<g stroke-width=".24907">
+<path d="M255.18-108.09V-84.25"/>
+<path d="M252.8-105.71H276.64"/>
+<path d="M257.56-108.09V-84.25"/>
+<path d="M252.8-103.3H276.64"/>
+<path d="M259.94-108.09V-84.25"/>
+<path d="M252.8-100.91H276.64"/>
+<path d="M262.32-108.09V-84.25"/>
+<path d="M252.8-98.53H276.64"/>
+<path d="M264.7-108.09V-84.25"/>
+<path d="M252.8-96.15H276.64"/>
+<path d="M267.08-108.09V-84.25"/>
+<path d="M252.8-93.77H276.64"/>
+<path d="M269.46-108.09V-84.25"/>
+<path d="M252.8-91.39H276.64"/>
+<path d="M271.85-108.09V-84.25"/>
+<path d="M252.8-89.01H276.64"/>
+<path d="M274.26-108.09V-84.25"/>
+<path d="M252.8-86.63H276.64"/>
+</g>
+</g>
+<path d="M279.02-108.09H281.4V-84.25H279.02Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M279.02-108.09H281.4V-84.25H279.02Z"/>
+<g stroke-width=".24907">
+<path d="M279.02-105.71H281.4"/>
+<path d="M279.02-103.3H281.4"/>
+<path d="M279.02-100.91H281.4"/>
+<path d="M279.02-98.53H281.4"/>
+<path d="M279.02-96.15H281.4"/>
+<path d="M279.02-93.77H281.4"/>
+<path d="M279.02-91.39H281.4"/>
+<path d="M279.02-89.01H281.4"/>
+<path d="M279.02-86.63H281.4"/>
+</g>
+</g>
+<path d="M282.59-108.09H284.97V-84.25H282.59Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M282.59-108.09H284.97V-84.25H282.59Z"/>
+<g stroke-width=".24907">
+<path d="M282.59-105.71H284.97"/>
+<path d="M282.59-103.3H284.97"/>
+<path d="M282.59-100.91H284.97"/>
+<path d="M282.59-98.53H284.97"/>
+<path d="M282.59-96.15H284.97"/>
+<path d="M282.59-93.77H284.97"/>
+<path d="M282.59-91.39H284.97"/>
+<path d="M282.59-89.01H284.97"/>
+<path d="M282.59-86.63H284.97"/>
+</g>
+</g>
+<path d="M286.16-108.09H288.54V-84.25H286.16Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M286.16-108.09H288.54V-84.25H286.16Z"/>
+<g stroke-width=".24907">
+<path d="M286.16-105.71H288.54"/>
+<path d="M286.16-103.3H288.54"/>
+<path d="M286.16-100.91H288.54"/>
+<path d="M286.16-98.53H288.54"/>
+<path d="M286.16-96.15H288.54"/>
+<path d="M286.16-93.77H288.54"/>
+<path d="M286.16-91.39H288.54"/>
+<path d="M286.16-89.01H288.54"/>
+<path d="M286.16-86.63H288.54"/>
+</g>
+</g>
+<path d="M289.73-108.09H292.11V-84.25H289.73Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M289.73-108.09H292.11V-84.25H289.73Z"/>
+<g stroke-width=".24907">
+<path d="M289.73-105.71H292.11"/>
+<path d="M289.73-103.3H292.11"/>
+<path d="M289.73-100.91H292.11"/>
+<path d="M289.73-98.53H292.11"/>
+<path d="M289.73-96.15H292.11"/>
+<path d="M289.73-93.77H292.11"/>
+<path d="M289.73-91.39H292.11"/>
+<path d="M289.73-89.01H292.11"/>
+<path d="M289.73-86.63H292.11"/>
+</g>
+</g>
+<path d="M293.3-108.09H295.69V-84.25H293.3Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M293.3-108.09H295.69V-84.25H293.3Z"/>
+<g stroke-width=".24907">
+<path d="M293.3-105.71H295.69"/>
+<path d="M293.3-103.3H295.69"/>
+<path d="M293.3-100.91H295.69"/>
+<path d="M293.3-98.53H295.69"/>
+<path d="M293.3-96.15H295.69"/>
+<path d="M293.3-93.77H295.69"/>
+<path d="M293.3-91.39H295.69"/>
+<path d="M293.3-89.01H295.69"/>
+<path d="M293.3-86.63H295.69"/>
+</g>
+</g>
+<path d="M298.1-108.09H300.48V-105.71H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-108.09H300.48V-105.71H298.1Z"/>
+<path d="M298.1-104.52H300.48V-102.11H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-104.52H300.48V-102.11H298.1Z"/>
+<path d="M298.1-100.91H300.48V-98.53H298.1Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M298.1-100.91H300.48V-98.53H298.1Z"/>
+<path d="M301.67-108.09H304.05V-105.71H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-108.09H304.05V-105.71H301.67Z"/>
+<path d="M301.67-104.52H304.05V-102.11H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-104.52H304.05V-102.11H301.67Z"/>
+<path d="M301.67-100.91H304.05V-98.53H301.67Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M301.67-100.91H304.05V-98.53H301.67Z"/>
+<path d="M373.04-112.31 374.15-112.17 375.17-111.74 376.05-111.06 376.73-110.18 377.15-109.16 377.3-108.09V-83.71L377.15-82.6 376.73-81.58 376.05-80.7 375.17-80.02 374.15-79.63 373.04-79.46H320.6L319.5-79.63 318.48-80.02 317.6-80.7 316.92-81.58 316.49-82.6 316.35-83.71V-108.09L316.49-109.16 316.92-110.18 317.6-111.06 318.48-111.74 319.5-112.17 320.6-112.31Z" fill="#dde4ed"/>
+<path stroke-width=".49814" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M373.04-112.31 374.15-112.17 375.17-111.74 376.05-111.06 376.73-110.18 377.15-109.16 377.3-108.09V-83.71L377.15-82.6 376.73-81.58 376.05-80.7 375.17-80.02 374.15-79.63 373.04-79.46H320.6L319.5-79.63 318.48-80.02 317.6-80.7 316.92-81.58 316.49-82.6 316.35-83.71V-108.09L316.49-109.16 316.92-110.18 317.6-111.06 318.48-111.74 319.5-112.17 320.6-112.31Z"/>
+<path d="M320.06-108.09H343.9V-84.25H320.06Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".79701" d="M320.06-108.09H343.9V-84.25H320.06Z"/>
+<g stroke-width=".24907">
+<path d="M322.44-108.09V-84.25"/>
+<path d="M320.06-105.71H343.9"/>
+<path d="M324.83-108.09V-84.25"/>
+<path d="M320.06-103.3H343.9"/>
+<path d="M327.21-108.09V-84.25"/>
+<path d="M320.06-100.91H343.9"/>
+<path d="M329.62-108.09V-84.25"/>
+<path d="M320.06-98.53H343.9"/>
+<path d="M332-108.09V-84.25"/>
+<path d="M320.06-96.15H343.9"/>
+<path d="M334.38-108.09V-84.25"/>
+<path d="M320.06-93.77H343.9"/>
+<path d="M336.76-108.09V-84.25"/>
+<path d="M320.06-91.39H343.9"/>
+<path d="M339.14-108.09V-84.25"/>
+<path d="M320.06-89.01H343.9"/>
+<path d="M341.52-108.09V-84.25"/>
+<path d="M320.06-86.63H343.9"/>
+</g>
+</g>
+<path d="M346.28-108.09H348.67V-84.25H346.28Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M346.28-108.09H348.67V-84.25H346.28Z"/>
+<g stroke-width=".24907">
+<path d="M346.28-105.71H348.67"/>
+<path d="M346.28-103.3H348.67"/>
+<path d="M346.28-100.91H348.67"/>
+<path d="M346.28-98.53H348.67"/>
+<path d="M346.28-96.15H348.67"/>
+<path d="M346.28-93.77H348.67"/>
+<path d="M346.28-91.39H348.67"/>
+<path d="M346.28-89.01H348.67"/>
+<path d="M346.28-86.63H348.67"/>
+</g>
+</g>
+<path d="M349.86-108.09H352.27V-84.25H349.86Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M349.86-108.09H352.27V-84.25H349.86Z"/>
+<g stroke-width=".24907">
+<path d="M349.86-105.71H352.27"/>
+<path d="M349.86-103.3H352.27"/>
+<path d="M349.86-100.91H352.27"/>
+<path d="M349.86-98.53H352.27"/>
+<path d="M349.86-96.15H352.27"/>
+<path d="M349.86-93.77H352.27"/>
+<path d="M349.86-91.39H352.27"/>
+<path d="M349.86-89.01H352.27"/>
+<path d="M349.86-86.63H352.27"/>
+</g>
+</g>
+<path d="M353.46-108.09H355.84V-84.25H353.46Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M353.46-108.09H355.84V-84.25H353.46Z"/>
+<g stroke-width=".24907">
+<path d="M353.46-105.71H355.84"/>
+<path d="M353.46-103.3H355.84"/>
+<path d="M353.46-100.91H355.84"/>
+<path d="M353.46-98.53H355.84"/>
+<path d="M353.46-96.15H355.84"/>
+<path d="M353.46-93.77H355.84"/>
+<path d="M353.46-91.39H355.84"/>
+<path d="M353.46-89.01H355.84"/>
+<path d="M353.46-86.63H355.84"/>
+</g>
+</g>
+<path d="M357.03-108.09H359.41V-84.25H357.03Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M357.03-108.09H359.41V-84.25H357.03Z"/>
+<g stroke-width=".24907">
+<path d="M357.03-105.71H359.41"/>
+<path d="M357.03-103.3H359.41"/>
+<path d="M357.03-100.91H359.41"/>
+<path d="M357.03-98.53H359.41"/>
+<path d="M357.03-96.15H359.41"/>
+<path d="M357.03-93.77H359.41"/>
+<path d="M357.03-91.39H359.41"/>
+<path d="M357.03-89.01H359.41"/>
+<path d="M357.03-86.63H359.41"/>
+</g>
+</g>
+<path d="M360.6-108.09H362.98V-84.25H360.6Z" fill="#9ab0ca"/>
+<g stroke-miterlimit="10" fill="none" stroke="#1f2328">
+<path stroke-width=".6376" d="M360.6-108.09H362.98V-84.25H360.6Z"/>
+<g stroke-width=".24907">
+<path d="M360.6-105.71H362.98"/>
+<path d="M360.6-103.3H362.98"/>
+<path d="M360.6-100.91H362.98"/>
+<path d="M360.6-98.53H362.98"/>
+<path d="M360.6-96.15H362.98"/>
+<path d="M360.6-93.77H362.98"/>
+<path d="M360.6-91.39H362.98"/>
+<path d="M360.6-89.01H362.98"/>
+<path d="M360.6-86.63H362.98"/>
+</g>
+</g>
+<path d="M365.36-108.09H367.74V-105.71H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-108.09H367.74V-105.71H365.36Z"/>
+<path d="M365.36-104.52H367.74V-102.11H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-104.52H367.74V-102.11H365.36Z"/>
+<path d="M365.36-100.91H367.74V-98.53H365.36Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M365.36-100.91H367.74V-98.53H365.36Z"/>
+<path d="M368.93-108.09H371.31V-105.71H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-108.09H371.31V-105.71H368.93Z"/>
+<path d="M368.93-104.52H371.31V-102.11H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-104.52H371.31V-102.11H368.93Z"/>
+<path d="M368.93-100.91H371.31V-98.53H368.93Z" fill="#9ab0ca"/>
+<path stroke-width=".5579" stroke-miterlimit="10" fill="none" stroke="#1f2328" d="M368.93-100.91H371.31V-98.53H368.93Z"/>
+</g>
+<use data-text="9" xlink:href="#s4-ldiv-opening--font_1_26" transform="matrix(14.346,0,0,-14.346,45.365,128.553)" fill="#1f2328"/>
+<use data-text="3" xlink:href="#s4-ldiv-opening--font_1_20" transform="matrix(14.346,0,0,-14.346,52.036,128.553)" fill="#1f2328"/>
+<use data-text="6" xlink:href="#s4-ldiv-opening--font_1_23" transform="matrix(14.346,0,0,-14.346,58.707,128.553)" fill="#1f2328"/>
+<use data-text="1" xlink:href="#s4-ldiv-opening--font_1_18" transform="matrix(14.346,0,0,-14.346,267.604,128.56)" fill="#1f2328"/>
+<use data-text="5" xlink:href="#s4-ldiv-opening--font_1_22" transform="matrix(14.346,0,0,-14.346,274.275,128.56)" fill="#1f2328"/>
+<use data-text="6" xlink:href="#s4-ldiv-opening--font_1_23" transform="matrix(14.346,0,0,-14.346,280.946,128.56)" fill="#1f2328"/>
+</svg>
+<figcaption><span class="fig-n">图 6.1.</span> 936 用十进制积木表示，分给 6 个托盘。每个托盘分到 1 个百、5 个十和 6 个一，即 156。 <a class="fig-src" href="https://github.com/tamnd/math3-handbook/blob/main/figs/S4/s4-ldiv-opening.py">源文件</a></figcaption>
+</figure>
+<p>小兰用第 5 章的竖式乘法检验答案：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>156</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>936</mn></mrow><annotation encoding="application/x-tex">156 \times 6 = 936</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">156</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">936</span></span></span></span>。所以没有缺少，也没有剩余。</p>
+<p>本的方法是个好的开始。他给每个班 100 本书，然后还可以再给 50 本，再给 6 本。金的积木也是这样做的，一次一个数位。本章你学习把金的分法写在纸上。这种笔算方法适用于 936 本书，也适用于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9072</mn></mrow><annotation encoding="application/x-tex">9072</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">9072</span></span></span></span> 本书。</p>
+<h2>学习目标</h2>
+<p>本章你将学会：</p>
+<ul>
+<li>用十进制积木分一个大数，从百位到个位，并把剩下的部分换成下一数位的十个；</li>
+<li>用竖式除法在纸上把大数除以一位数，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>936</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>156</mn></mrow><annotation encoding="application/x-tex">936 \div 6 = 156</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">936</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">156</span></span></span></span>；</li>
+<li>当一个数位太小而不够分时，在商中写 0，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>816</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">816 \div 8 = 102</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">816</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">102</span></span></span></span>；</li>
+<li>用乘法检验除法：商乘除数，再加余数，等于被除数；</li>
+<li>除以两位数，并用估计求出每一位数字，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>936</mn><mo>÷</mo><mn>12</mn><mo>=</mo><mn>78</mn></mrow><annotation encoding="application/x-tex">936 \div 12 = 78</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">936</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">78</span></span></span></span>；</li>
+<li>判断余数在实际情境中表示什么。</li>
+</ul>
+<h3>学习之前</h3>
+<p>你会乘法表中的 除法<span class="homeref">S3 §6.2</span> 事实（S3 第 6 章）。你会带余数的除法，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>3</mn><mtext> r </mtext><mn>2</mn></mrow><annotation encoding="application/x-tex">14 \div 4 = 3 \text{ r } 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">14</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mord text"><span class="mord"> r </span></span><span class="mord">2</span></span></span></span>，并且知道余数小于除数（S3 第 7 章）。你会用竖式做减法（S2 第 6 章）。你会用竖式把大数相乘（第 5 章），也会乘 10 和乘 100（第 4 章）。</p>
+<div class="box note">
+<p><span class="box-title">致家长</span></p>
+<p>本章从用十进制积木平均分出发，建立除法的笔算方法。孩子先分百位，把剩下的百换成十，再分十位，依此类推。竖式除法就是这种分法的记录。让孩子使用积木或图画，直到笔算的每一步都有意义。有两点需要特别注意：当一个数位太小而不够分时，商中要写 0；当除数是两位数时，每一位数字的选择。每次除法最后都用乘法检验。</p>
+</div>
+<nav class="in-chapter" aria-label="本章内容">
+<p class="label">本章内容</p>
+<ol>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-share/"><span class="num">6.1</span> 分百位、十位和个位</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-share/#sec-ldiv-written"><span class="num">6.2</span> 纸上的竖式除法</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-share/#sec-ldiv-zeros"><span class="num">6.3</span> 每个数位都有一个数字</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-check/"><span class="num">6.4</span> 用乘法检验</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-check/#sec-ldiv-two-digit"><span class="num">6.5</span> 除以两位数</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-check/#sec-ldiv-stories"><span class="num">6.6</span> 实际情境中的余数</a></li>
+<li><a href="/zh-cn/read/s4/long-division/#notes">注释</a></li>
+<li><a href="/zh-cn/read/s4/long-division/#summary">小结</a></li>
+<li><a href="/zh-cn/read/s4/long-division/ldiv-check/#exercises-6">练习</a></li>
+</ol>
+</nav>
+<section class="chapter-part" id="notes">
+<h2 id="notes-6">注释</h2>
+<div class="box note">
+<p><span class="box-title">你知道吗？</span></p>
+<p>你知道吗？五百年前，欧洲许多人用帆船法做除法。他们每用过一位数字就把它划掉，并把新的数字写在上面，所以做完整页看起来像一艘带帆的船。史密斯的数学史记载，1491 年菲利波·卡兰德里在佛罗伦萨出版的一本算术书中印有一种接近我们今天竖式除法的格式 [<a href="/zh-cn/read/s4/long-division/ldiv-check/#ref-6-smith1925">Smith 1925</a>]。它慢慢地取代了帆船法，因为计算保留在页面上，你可以检验每一步。</p>
+</div>
+<h3>后续学习</h3>
+<p>在第 8 章你将求一个数的因数，余数为 0 的除法告诉你除数是因数。在第 11 章，你会在除之前先估计商。在 S6 中，你会把竖式除法继续到个位之后，进入十分之一位和百分之一位，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>÷</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">7 \div 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">7</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 就变成 1.75。</p>
+<h3>致与孩子一起阅读的成年人</h3>
+<p>竖式除法是四种笔算方法中最难的，因为每一轮都需要一次乘法、一次减法和一次猜测。孩子如果把它当作一串规则来学，就会忘记 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>816</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">816 \div 8 = 102</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">816</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">102</span></span></span></span> 中的 0，也不能判断一位数字什么时候太小 [<a href="/zh-cn/read/s2/columns/#ref-6-ma1999">Ma 1999</a>]。第一节的积木使每一步都有意义：落下下一个数字，就是把剩下的部分换成下一数位的十个 [<a href="/zh-cn/read/s1/subtracting/#ref-6-vandewalle2019">de Walle 等 2019</a>]。请孩子说出每一行表示什么。例如，33 个十给每个托盘 5 个十。除以两位数依靠一个事实：商的数字是乘积不超过被除数的最大数字 [<a href="/zh-cn/read/s1/subtracting/#ref-6-wu2011">Wu 2011</a>]。最后用乘法检验，能让孩子自己发现大多数错误。</p>
+</section>
+<section class="chapter-part" id="summary">
+<h2 id="summary-6">小结</h2>
+<ul>
+<li>本章开头，6 个班分 936 本书。金一次一个数位地分积木，每个班分到 156 本书。</li>
+<li>要除以一位数，先分最大的数位，再把剩下的部分换成下一数位的十个（<a href="/zh-cn/read/s4/long-division/ldiv-share/#prop-ldiv-share">命题 6.1</a>）。</li>
+<li>在除法中，被除数是我们要分的数，除数是用来除的数，商是答案。</li>
+<li>竖式除法用四个步骤把分法写在纸上：除、乘、减、落下。最后余下的数是余数，它小于除数（<a href="/zh-cn/read/s4/long-division/ldiv-share/#prop-ldiv-steps">命题 6.4</a>）。</li>
+<li>从第一位数字之后，被除数的每个数字上方商都有一个数字。当一个数位太小而不够分时，那一位数字是 0，如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>816</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">816 \div 8 = 102</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">816</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">102</span></span></span></span>（<a href="/zh-cn/read/s4/long-division/ldiv-share/#prop-ldiv-zero">命题 6.8</a>）。</li>
+<li>检验除法：商乘除数，再加余数，等于被除数（<a href="/zh-cn/read/s4/long-division/ldiv-check/#prop-ldiv-check">命题 6.10</a>）。</li>
+<li>当除数是两位数时，用除数的乘法表，或者用估计加检验来求每一位数字（<a href="/zh-cn/read/s4/long-division/ldiv-check/#prop-ldiv-digit">命题 6.13</a>）。</li>
+<li>在实际情境中，再读一遍问题来决定余数的含义。</li>
+</ul>
+</section>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S4-big-numbers/06-long-division/index.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/zh-cn/read/s4/long-multiplication/lmul-bigger/"><span class="pager-word">上一页</span> <span class="pager-title"><span class="num">5.4</span> 更大的数</span></a><a class="next" rel="next" href="/zh-cn/read/s4/long-division/ldiv-share/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">6.1</span> 分百位、十位和个位</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>
