@@ -187,8 +187,8 @@
       "title": "题目 #449",
       "question_type": "detailed_answer",
       "question_type_label": "解答题",
-      "difficulty": "advanced",
-      "difficulty_label": "拓展题",
+      "difficulty": "unclassified",
+      "difficulty_label": "未分类",
       "originality": "原创",
       "source": "",
       "content": "我国古代数学典籍《九章算术·商功》中记载了一种名为\"刍童\"的几何体(\"刍\"指草,\"童\"指堆,原指形似草料堆的台状体).在立体几何中,刍童是指上下两个底面均为矩形、两底面互相平行且对应边互相平行的六面体(四个侧面均为梯形).\n\n如图所示的刍童 $ABCD\\text{-}A_1B_1C_1D_1$ 中,上底面矩形 $A_1B_1C_1D_1$ 的边长 $A_1B_1 = a$,$B_1C_1 = b$(面积 $S_1 = ab$),下底面矩形 $ABCD$ 的边长 $AB = c$,$BC = d$(面积 $S_2 = cd$),其中 $0 < a < c$,$0 < b < d$;两底面之间的距离(高)为 $h$,且上、下底面中心的连线垂直于底面.\n\n\n![插图](/assets/uploads/5f14fcff34ac4fcca306b8709630b22b.png){width=50 align=center}\n\n\n\n(1)试通过适当的分割,用 $a, b, c, d, h$ 推导出该刍童的体积公式 $V$;\n\n(2)刍童并不一定是四棱台.请写出该刍童恰好为四棱台时 $a, b, c, d$ 应满足的数量关系,并验证此时(1)中所得公式与教材中的棱台体积公式 $V = \\dfrac{1}{3}(S_1 + S_2 + \\sqrt{S_1 S_2})h$ 一致.",
@@ -220,14 +220,36 @@
       "tag_chains": [
         [
           {
-            "id": 6,
-            "name": "立体几何",
-            "sort_order": 9
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
           },
           {
-            "id": 559,
-            "name": "表面积、体积",
-            "sort_order": 2
+            "id": 148,
+            "name": "MSC 28 测度与积分",
+            "sort_order": 18
+          },
+          {
+            "id": 5830,
+            "name": "长方体的体积",
+            "sort_order": 226
+          }
+        ],
+        [
+          {
+            "id": 129,
+            "name": "未归入领域的标签（按 MSC 大类）",
+            "sort_order": 100
+          },
+          {
+            "id": 167,
+            "name": "MSC 52 离散几何与凸几何",
+            "sort_order": 37
+          },
+          {
+            "id": 23069,
+            "name": "混合体积（概念）",
+            "sort_order": 190
           }
         ]
       ],
@@ -235,12 +257,12 @@
       "shared_at": "2026-12-27",
       "shared_iso": "2026-12-27T14:23:24+08:00",
       "created_iso": "2026-12-15T11:21:17+08:00",
-      "updated_iso": "2026-12-27T14:24:45+08:00",
+      "updated_iso": "2026-12-28T10:28:03+08:00",
       "excerpt": "我国古代数学典籍《九章算术·商功》中记载了一种名为\"刍童\"的几何体(\"刍\"指草,\"童\"指堆,原指形似草料堆的台状体).在立体几何中,刍童是指上下两个底面均为矩形、两底面互相平行且对应边互相平行的六面体(四个侧面均为梯形). 如图所示的刍童 中,上底面矩形 的边长 , (面积 ),…",
-      "content_hash": "41dcd986688b12bb38b7f11a81484c346d39f1d82de5b176fe1082c99e4b3f40",
-      "synced_at": "2026-12-27T14:27:57+08:00",
+      "content_hash": "6ccd6e6218989c21b326553fe270f61bfd9500e06b90e90661ba08606699a8aa",
+      "synced_at": "2026-12-28T10:40:29+08:00",
       "resynced": true,
-      "sync_count": 3
+      "sync_count": 4
     },
     {
       "id": 450,
