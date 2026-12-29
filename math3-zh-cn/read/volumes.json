@@ -2789,6 +2789,96 @@
     161,
     161
    ]
+  },
+  {
+   "code": "T1",
+   "title": "初等数论",
+   "slug": "elementary-number-theory",
+   "url": "/math3-zh-cn/read/t1/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "T",
+   "shelf_name": "数论",
+   "pages_planned": 350,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/t1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-T cloth-T1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/t1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">T1</span><span class=\"cover-title\">初等数论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "F1 讲授同余、费马小定理与中国剩余定理。本卷接着追问：哪些素数是两个平方数之和，哪些数是模素数的平方，哪些方程有整数解，以及计算机如何检验一个 600 位的数是否为素数。本卷只需 F1 的基础，基础扎实的高中生也能读懂，最后一章介绍数学奥林匹克数论的方法。",
+   "first": "/math3-zh-cn/read/t1/t1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 环 ℤ/nℤ 及其单位群",
+     "url": "/math3-zh-cn/read/t1/integers-mod-n/"
+    },
+    {
+     "num": 2,
+     "title": "2 阶与原根",
+     "url": "/math3-zh-cn/read/t1/primitive-roots/"
+    },
+    {
+     "num": 3,
+     "title": "3 二次剩余与勒让德符号",
+     "url": "/math3-zh-cn/read/t1/quadratic-residues/"
+    },
+    {
+     "num": 4,
+     "title": "4 二次互反律",
+     "url": "/math3-zh-cn/read/t1/reciprocity/"
+    },
+    {
+     "num": 5,
+     "title": "5 算术函数",
+     "url": "/math3-zh-cn/read/t1/arithmetic-functions/"
+    },
+    {
+     "num": 6,
+     "title": "6 二平方和与四平方和",
+     "url": "/math3-zh-cn/read/t1/sums-of-squares/"
+    },
+    {
+     "num": 7,
+     "title": "7 连分数",
+     "url": "/math3-zh-cn/read/t1/continued-fractions/"
+    },
+    {
+     "num": 8,
+     "title": "8 佩尔方程",
+     "url": "/math3-zh-cn/read/t1/pell/"
+    },
+    {
+     "num": 9,
+     "title": "9 丢番图方程",
+     "url": "/math3-zh-cn/read/t1/diophantine/"
+    },
+    {
+     "num": 10,
+     "title": "10 切比雪夫界与伯特兰公设",
+     "url": "/math3-zh-cn/read/t1/chebyshev-bertrand/"
+    },
+    {
+     "num": 11,
+     "title": "11 素性检验与因式分解",
+     "url": "/math3-zh-cn/read/t1/primality-factoring/"
+    },
+    {
+     "num": 12,
+     "title": "12 竞赛数学问题的方法",
+     "url": "/math3-zh-cn/read/t1/olympiad-methods/"
+    }
+   ],
+   "files": {},
+   "figures": 107,
+   "pages": 56,
+   "translated": [
+    159,
+    159
+   ]
   }
  ],
  "next": [
