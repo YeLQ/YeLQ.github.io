@@ -3080,6 +3080,102 @@
     152,
     152
    ]
+  },
+  {
+   "code": "P1",
+   "title": "概率论",
+   "slug": "probability",
+   "url": "/math3-zh-cn/read/p1/",
+   "chapters": 13,
+   "complete": true,
+   "status": "已完成，共 13 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "P",
+   "shelf_name": "概率与统计",
+   "pages_planned": 450,
+   "needs": [
+    "N1",
+    "D1"
+   ],
+   "cover": "/math3-zh-cn/read/p1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-P cloth-P1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/p1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">P1</span><span class=\"cover-title\">概率论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "概率论是研究不确定性的数学，每一门科学都在使用它。本卷教你建立概率模型，用随机变量、它们的分布与期望进行计算，并证明使平均结果变得可预测的两条定律：大数定律与中心极限定理。本卷还给出马尔可夫链与模拟，使你能够在计算机上检验每个答案。",
+   "first": "/math3-zh-cn/read/p1/p1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 概率空间",
+     "url": "/math3-zh-cn/read/p1/probability-spaces/"
+    },
+    {
+     "num": 2,
+     "title": "2 条件概率与独立性",
+     "url": "/math3-zh-cn/read/p1/conditional-probability/"
+    },
+    {
+     "num": 3,
+     "title": "3 随机变量与分布",
+     "url": "/math3-zh-cn/read/p1/random-variables/"
+    },
+    {
+     "num": 4,
+     "title": "4 期望",
+     "url": "/math3-zh-cn/read/p1/expectation/"
+    },
+    {
+     "num": 5,
+     "title": "5 经典离散分布",
+     "url": "/math3-zh-cn/read/p1/discrete-distributions/"
+    },
+    {
+     "num": 6,
+     "title": "6 经典连续分布",
+     "url": "/math3-zh-cn/read/p1/continuous-distributions/"
+    },
+    {
+     "num": 7,
+     "title": "7 联合分布",
+     "url": "/math3-zh-cn/read/p1/joint-distributions/"
+    },
+    {
+     "num": 8,
+     "title": "8 条件分布与条件期望",
+     "url": "/math3-zh-cn/read/p1/conditional-expectation/"
+    },
+    {
+     "num": 9,
+     "title": "9 生成函数与变换",
+     "url": "/math3-zh-cn/read/p1/generating-functions-and-transforms/"
+    },
+    {
+     "num": 10,
+     "title": "10 不等式与大数定律",
+     "url": "/math3-zh-cn/read/p1/laws-of-large-numbers/"
+    },
+    {
+     "num": 11,
+     "title": "11 中心极限定理",
+     "url": "/math3-zh-cn/read/p1/central-limit-theorem/"
+    },
+    {
+     "num": 12,
+     "title": "12 马尔可夫链",
+     "url": "/math3-zh-cn/read/p1/markov/"
+    },
+    {
+     "num": 13,
+     "title": "13 模拟",
+     "url": "/math3-zh-cn/read/p1/simulation/"
+    }
+   ],
+   "files": {},
+   "figures": 122,
+   "pages": 81,
+   "translated": [
+    174,
+    174
+   ]
   }
  ],
  "next": [
