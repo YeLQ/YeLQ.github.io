@@ -2879,6 +2879,116 @@
     159,
     159
    ]
+  },
+  {
+   "code": "D1",
+   "title": "离散数学",
+   "slug": "discrete-mathematics",
+   "url": "/math3-zh-cn/read/d1/",
+   "chapters": 16,
+   "complete": true,
+   "status": "已完成，共 16 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "D",
+   "shelf_name": "离散数学",
+   "pages_planned": 450,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/d1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-D cloth-D1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/d1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">D1</span><span class=\"cover-title\">离散数学</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "计算机处理的大多数对象都是有限的：列表、网络、日程表、编码。本卷教你对它们计数，求解它们给出的递推关系，证明关于图、树、匹配与着色的第一批定理，用有限概率进行计算，并说明处理这些对象的算法需要运行多久。本系列后续各卷以及 P 系列的每一卷都要用到这些工具。",
+   "first": "/math3-zh-cn/read/d1/d1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 计数原理",
+     "url": "/math3-zh-cn/read/d1/counting/"
+    },
+    {
+     "num": 2,
+     "title": "2 排列与组合",
+     "url": "/math3-zh-cn/read/d1/permutations-combinations/"
+    },
+    {
+     "num": 3,
+     "title": "3 二项式系数",
+     "url": "/math3-zh-cn/read/d1/binomial/"
+    },
+    {
+     "num": 4,
+     "title": "4 鸽巢原理",
+     "url": "/math3-zh-cn/read/d1/pigeonhole/"
+    },
+    {
+     "num": 5,
+     "title": "5 容斥原理",
+     "url": "/math3-zh-cn/read/d1/inclusion-exclusion/"
+    },
+    {
+     "num": 6,
+     "title": "6 递推关系",
+     "url": "/math3-zh-cn/read/d1/recurrence-relations/"
+    },
+    {
+     "num": 7,
+     "title": "7 生成函数",
+     "url": "/math3-zh-cn/read/d1/generating-functions/"
+    },
+    {
+     "num": 8,
+     "title": "8 集合分拆、整数分拆与斯特林数",
+     "url": "/math3-zh-cn/read/d1/partitions-stirling/"
+    },
+    {
+     "num": 9,
+     "title": "9 图",
+     "url": "/math3-zh-cn/read/d1/graphs/"
+    },
+    {
+     "num": 10,
+     "title": "10 途径、路与连通性",
+     "url": "/math3-zh-cn/read/d1/connectivity/"
+    },
+    {
+     "num": 11,
+     "title": "11 树",
+     "url": "/math3-zh-cn/read/d1/trees/"
+    },
+    {
+     "num": 12,
+     "title": "12 匹配",
+     "url": "/math3-zh-cn/read/d1/matchings/"
+    },
+    {
+     "num": 13,
+     "title": "13 着色与平面图",
+     "url": "/math3-zh-cn/read/d1/colorings-planar/"
+    },
+    {
+     "num": 14,
+     "title": "14 拉姆齐理论初步",
+     "url": "/math3-zh-cn/read/d1/ramsey/"
+    },
+    {
+     "num": 15,
+     "title": "15 离散概率",
+     "url": "/math3-zh-cn/read/d1/probability/"
+    },
+    {
+     "num": 16,
+     "title": "16 渐近分析与算法",
+     "url": "/math3-zh-cn/read/d1/asymptotics/"
+    }
+   ],
+   "files": {},
+   "figures": 124,
+   "pages": 71,
+   "translated": [
+    206,
+    206
+   ]
   }
  ],
  "next": [
