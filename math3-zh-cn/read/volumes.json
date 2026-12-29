@@ -2394,6 +2394,401 @@
     222,
     222
    ]
+  },
+  {
+   "code": "A2",
+   "title": "高等线性代数",
+   "slug": "advanced-linear-algebra",
+   "url": "/math3-zh-cn/read/a2/",
+   "chapters": 14,
+   "complete": true,
+   "status": "已完成，共 14 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 450,
+   "needs": [
+    "A1",
+    "N1"
+   ],
+   "cover": "/math3-zh-cn/read/a2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A2</span><span class=\"cover-title\">高等线性代数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "A1 讨论的是实数矩阵。本卷在任意域上的向量空间中展开，追问线性映射在合适的基下具有怎样的形状。你将学习各种标准形、度量长度与角度的形式，以及在数值计算中控制特征值的不等式。",
+   "first": "/math3-zh-cn/read/a2/a2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 域上的向量空间",
+     "url": "/math3-zh-cn/read/a2/vector-spaces/"
+    },
+    {
+     "num": 2,
+     "title": "2 商",
+     "url": "/math3-zh-cn/read/a2/quotients/"
+    },
+    {
+     "num": 3,
+     "title": "3 对偶",
+     "url": "/math3-zh-cn/read/a2/duality/"
+    },
+    {
+     "num": 4,
+     "title": "4 直和与不变子空间",
+     "url": "/math3-zh-cn/read/a2/invariant-subspaces/"
+    },
+    {
+     "num": 5,
+     "title": "5 算子的多项式",
+     "url": "/math3-zh-cn/read/a2/polynomials-of-operators/"
+    },
+    {
+     "num": 6,
+     "title": "6 若尔当标准形",
+     "url": "/math3-zh-cn/read/a2/jordan-form/"
+    },
+    {
+     "num": 7,
+     "title": "7 F[x] 上的模与有理标准形",
+     "url": "/math3-zh-cn/read/a2/rational-form/"
+    },
+    {
+     "num": 8,
+     "title": "8 复内积空间",
+     "url": "/math3-zh-cn/read/a2/complex-inner-products/"
+    },
+    {
+     "num": 9,
+     "title": "9 正规算子与谱定理",
+     "url": "/math3-zh-cn/read/a2/spectral/"
+    },
+    {
+     "num": 10,
+     "title": "10 双线性型与二次型",
+     "url": "/math3-zh-cn/read/a2/forms/"
+    },
+    {
+     "num": 11,
+     "title": "11 张量积",
+     "url": "/math3-zh-cn/read/a2/tensor-products/"
+    },
+    {
+     "num": 12,
+     "title": "12 多重线性代数与外代数",
+     "url": "/math3-zh-cn/read/a2/exterior-algebra/"
+    },
+    {
+     "num": 13,
+     "title": "13 矩阵分析",
+     "url": "/math3-zh-cn/read/a2/matrix-analysis/"
+    },
+    {
+     "num": 14,
+     "title": "14 数值线性代数与前路",
+     "url": "/math3-zh-cn/read/a2/numerical-linear-algebra/"
+    }
+   ],
+   "files": {},
+   "figures": 132,
+   "pages": 72,
+   "translated": [
+    184,
+    184
+   ]
+  },
+  {
+   "code": "A3",
+   "title": "群",
+   "slug": "groups",
+   "url": "/math3-zh-cn/read/a3/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 400,
+   "needs": [
+    "F1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/a3/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A3\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a3/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A3</span><span class=\"cover-title\">群</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "群刻画对称性：正方形的、晶体的、方程的、谜题的。本卷教你如何把一个有限群分解成能叫出名字的部件，并判定给定阶的群有哪些存在。后面每一卷代数都从这里出发。",
+   "first": "/math3-zh-cn/read/a3/a3-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 对称性与群的公理",
+     "url": "/math3-zh-cn/read/a3/symmetries/"
+    },
+    {
+     "num": 2,
+     "title": "2 子群、陪集与拉格朗日定理",
+     "url": "/math3-zh-cn/read/a3/subgroups-cosets/"
+    },
+    {
+     "num": 3,
+     "title": "3 同态、正规子群与商群",
+     "url": "/math3-zh-cn/read/a3/homomorphisms-quotients/"
+    },
+    {
+     "num": 4,
+     "title": "4 群作用、轨道与类方程",
+     "url": "/math3-zh-cn/read/a3/group-actions/"
+    },
+    {
+     "num": 5,
+     "title": "5 Sylow 定理",
+     "url": "/math3-zh-cn/read/a3/sylow/"
+    },
+    {
+     "num": 6,
+     "title": "6 对称群与交错群，及 Aₙ 的单性",
+     "url": "/math3-zh-cn/read/a3/symmetric-alternating/"
+    },
+    {
+     "num": 7,
+     "title": "7 直积与半直积",
+     "url": "/math3-zh-cn/read/a3/products/"
+    },
+    {
+     "num": 8,
+     "title": "8 有限生成交换群",
+     "url": "/math3-zh-cn/read/a3/abelian-groups/"
+    },
+    {
+     "num": 9,
+     "title": "9 合成列与若尔当-赫尔德定理",
+     "url": "/math3-zh-cn/read/a3/composition-series/"
+    },
+    {
+     "num": 10,
+     "title": "10 可解群与幂零群",
+     "url": "/math3-zh-cn/read/a3/solvable-nilpotent/"
+    },
+    {
+     "num": 11,
+     "title": "11 自由群与表现",
+     "url": "/math3-zh-cn/read/a3/free-groups/"
+    },
+    {
+     "num": 12,
+     "title": "12 阶不超过 15 的群",
+     "url": "/math3-zh-cn/read/a3/small-groups/"
+    }
+   ],
+   "files": {},
+   "figures": 112,
+   "pages": 59,
+   "translated": [
+    156,
+    156
+   ]
+  },
+  {
+   "code": "N2",
+   "title": "多元微积分",
+   "slug": "multivariable-calculus",
+   "url": "/math3-zh-cn/read/n2/",
+   "chapters": 16,
+   "complete": true,
+   "status": "已完成，共 16 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 500,
+   "needs": [
+    "N1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/n2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N2</span><span class=\"cover-title\">多元微积分</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "世界不止一个变量。本卷将微积分与线性代数结合起来：导数变成矩阵，带约束的极值问题变成拉格朗日乘子，而格林、斯托克斯和高斯这三条积分定理则给出了物理与工程的语言。",
+   "first": "/math3-zh-cn/read/n2/n2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 空间 ℝⁿ",
+     "url": "/math3-zh-cn/read/n2/rn/"
+    },
+    {
+     "num": 2,
+     "title": "2 开集、极限与连续性",
+     "url": "/math3-zh-cn/read/n2/open-sets-continuity/"
+    },
+    {
+     "num": 3,
+     "title": "3 曲线",
+     "url": "/math3-zh-cn/read/n2/curves/"
+    },
+    {
+     "num": 4,
+     "title": "4 偏导数与全导数",
+     "url": "/math3-zh-cn/read/n2/total-derivative/"
+    },
+    {
+     "num": 5,
+     "title": "5 链式法则",
+     "url": "/math3-zh-cn/read/n2/chain-rule/"
+    },
+    {
+     "num": 6,
+     "title": "6 高阶导数与泰勒公式",
+     "url": "/math3-zh-cn/read/n2/higher-derivatives/"
+    },
+    {
+     "num": 7,
+     "title": "7 极值",
+     "url": "/math3-zh-cn/read/n2/extrema/"
+    },
+    {
+     "num": 8,
+     "title": "8 反函数定理与隐函数定理",
+     "url": "/math3-zh-cn/read/n2/inverse-implicit/"
+    },
+    {
+     "num": 9,
+     "title": "9 拉格朗日乘子",
+     "url": "/math3-zh-cn/read/n2/lagrange/"
+    },
+    {
+     "num": 10,
+     "title": "10 重积分",
+     "url": "/math3-zh-cn/read/n2/multiple-integrals/"
+    },
+    {
+     "num": 11,
+     "title": "11 变量代换",
+     "url": "/math3-zh-cn/read/n2/change-of-variables/"
+    },
+    {
+     "num": 12,
+     "title": "12 线积分与向量场",
+     "url": "/math3-zh-cn/read/n2/line-integrals/"
+    },
+    {
+     "num": 13,
+     "title": "13 格林定理",
+     "url": "/math3-zh-cn/read/n2/green/"
+    },
+    {
+     "num": 14,
+     "title": "14 曲面与曲面积分",
+     "url": "/math3-zh-cn/read/n2/surfaces/"
+    },
+    {
+     "num": 15,
+     "title": "15 斯托克斯定理与高斯定理",
+     "url": "/math3-zh-cn/read/n2/stokes-gauss/"
+    },
+    {
+     "num": 16,
+     "title": "16 微分形式初探",
+     "url": "/math3-zh-cn/read/n2/differential-forms/"
+    }
+   ],
+   "files": {},
+   "figures": 140,
+   "pages": 87,
+   "translated": [
+    201,
+    201
+   ]
+  },
+  {
+   "code": "N4",
+   "title": "常微分方程",
+   "slug": "ordinary-differential-equations",
+   "url": "/math3-zh-cn/read/n4/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 427,
+   "needs": [
+    "N2",
+    "N3",
+    "A2"
+   ],
+   "cover": "/math3-zh-cn/read/n4/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N4\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n4/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N4</span><span class=\"cover-title\">常微分方程</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "大多数科学定律都是微分方程，而其中大多数无法用公式求解。本卷讲授解何时存在且唯一、解如何依赖于其数据，以及如何不解方程，仅凭相平面的一幅图读出其长期行为。",
+   "first": "/math3-zh-cn/read/n4/n4-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 一阶方程及其解法",
+     "url": "/math3-zh-cn/read/n4/first-order/"
+    },
+    {
+     "num": 2,
+     "title": "2 常系数线性方程组与矩阵指数",
+     "url": "/math3-zh-cn/read/n4/linear-systems/"
+    },
+    {
+     "num": 3,
+     "title": "3 存在性与唯一性：皮卡-林德勒夫定理",
+     "url": "/math3-zh-cn/read/n4/existence-uniqueness/"
+    },
+    {
+     "num": 4,
+     "title": "4 对初值的依赖与格朗沃尔不等式",
+     "url": "/math3-zh-cn/read/n4/dependence/"
+    },
+    {
+     "num": 5,
+     "title": "5 变系数线性方程与朗斯基行列式",
+     "url": "/math3-zh-cn/read/n4/variable-coefficients/"
+    },
+    {
+     "num": 6,
+     "title": "6 级数解、正则奇点与贝塞尔方程",
+     "url": "/math3-zh-cn/read/n4/series-solutions/"
+    },
+    {
+     "num": 7,
+     "title": "7 边值问题与格林函数",
+     "url": "/math3-zh-cn/read/n4/boundary-value/"
+    },
+    {
+     "num": 8,
+     "title": "8 施图姆-刘维尔理论与振荡",
+     "url": "/math3-zh-cn/read/n4/sturm-liouville/"
+    },
+    {
+     "num": 9,
+     "title": "9 平衡点与线性化",
+     "url": "/math3-zh-cn/read/n4/linearization/"
+    },
+    {
+     "num": 10,
+     "title": "10 稳定性与李雅普诺夫函数",
+     "url": "/math3-zh-cn/read/n4/lyapunov/"
+    },
+    {
+     "num": 11,
+     "title": "11 相平面",
+     "url": "/math3-zh-cn/read/n4/phase-plane/"
+    },
+    {
+     "num": 12,
+     "title": "12 周期轨道与庞加莱-本迪克松定理",
+     "url": "/math3-zh-cn/read/n4/poincare-bendixson/"
+    }
+   ],
+   "files": {},
+   "figures": 118,
+   "pages": 87,
+   "translated": [
+    161,
+    161
+   ]
   }
  ],
  "next": [
