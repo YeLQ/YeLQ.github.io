@@ -2989,6 +2989,97 @@
     206,
     206
    ]
+  },
+  {
+   "code": "D2",
+   "title": "组合学",
+   "slug": "combinatorics",
+   "url": "/math3-zh-cn/read/d2/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "D",
+   "shelf_name": "离散数学",
+   "pages_planned": 400,
+   "needs": [
+    "D1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/d2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-D cloth-D2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/d2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">D2</span><span class=\"cover-title\">组合学</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "D1 教你用双射、递推和简单的生成函数来计数。本卷把这些工具提升为一套方法：一个计数问题化为一个幂级数的方程，然后你去解这个方程、求它的逆，或者读出它的奇点。学完本卷，你就能计数树、整数分拆、按统计量计数的排列、互不相交的路径以及对称意义下的项链，并估计这类计数的增长速度。",
+   "first": "/math3-zh-cn/read/d2/d2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 双射与变号对合",
+     "url": "/math3-zh-cn/read/d2/involutions/"
+    },
+    {
+     "num": 2,
+     "title": "2 不相交格路与林德斯特伦-盖塞尔-维耶诺引理",
+     "url": "/math3-zh-cn/read/d2/lgv/"
+    },
+    {
+     "num": 3,
+     "title": "3 排列统计量：逆序、下降与欧拉数",
+     "url": "/math3-zh-cn/read/d2/permutation-statistics/"
+    },
+    {
+     "num": 4,
+     "title": "4 q-模拟与高斯二项式系数",
+     "url": "/math3-zh-cn/read/d2/q-analogues/"
+    },
+    {
+     "num": 5,
+     "title": "5 分拆恒等式：欧拉五边形数定理与雅可比三重积",
+     "url": "/math3-zh-cn/read/d2/partition-identities/"
+    },
+    {
+     "num": 6,
+     "title": "6 有理生成函数与转移矩阵法",
+     "url": "/math3-zh-cn/read/d2/transfer-matrix/"
+    },
+    {
+     "num": 7,
+     "title": "7 无标号结构的符号方法",
+     "url": "/math3-zh-cn/read/d2/symbolic-method/"
+    },
+    {
+     "num": 8,
+     "title": "8 有标号结构与指数公式",
+     "url": "/math3-zh-cn/read/d2/labelled-structures/"
+    },
+    {
+     "num": 9,
+     "title": "9 偏序集、关联代数与莫比乌斯反演",
+     "url": "/math3-zh-cn/read/d2/mobius-inversion/"
+    },
+    {
+     "num": 10,
+     "title": "10 对称意义下的计数：伯恩赛德引理与波利亚定理",
+     "url": "/math3-zh-cn/read/d2/polya/"
+    },
+    {
+     "num": 11,
+     "title": "11 系数的渐近：极点、鞍点与奇点分析初探",
+     "url": "/math3-zh-cn/read/d2/coefficient-asymptotics/"
+    },
+    {
+     "num": 12,
+     "title": "12 拉格朗日反演与树的计数",
+     "url": "/math3-zh-cn/read/d2/lagrange-inversion/"
+    }
+   ],
+   "files": {},
+   "figures": 116,
+   "pages": 64,
+   "translated": [
+    152,
+    152
+   ]
   }
  ],
  "next": [
