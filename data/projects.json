@@ -1,9 +1,9 @@
 {
   "projects": [
     {
-      "name": "math3.0-chinese-translation",
-      "url": "https://github.com/YeLQ/math3.0-chinese-translation",
-      "description": "Duc-Tam Nguyen 的 Math 3.0 系列教材中译本（S1–S24 与 F1《证明》），逐步更新。",
+      "name": "math3-zh-cn",
+      "url": "https://github.com/YeLQ/math3-zh-cn",
+      "description": "Duc-Tam Nguyen 的 Math 3.0 系列教材中译本（已收录 S/F/A/N/T/D/P 共 35 册），逐步更新。",
       "tags": ["数学", "翻译", "教材"]
     }
   ]
